@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -538,6 +538,34 @@
       "related_event_ids": []
     },
     {
+      "id": "uab-cvc-tensor-networks-2026",
+      "title": "Tensor Networks Workshop",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-03",
+      "location": {
+        "city": "Bellaterra",
+        "country": "Spain",
+        "region": "Europe",
+        "venue": "CVC Lecture Hall, Computer Vision Center, Universitat Autònoma de Barcelona campus"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Tensor networks",
+        "Numerical methods",
+        "Quantum information"
+      ],
+      "summary": "Computer-science-oriented tensor-network workshop with introductory and hands-on sessions, combinatorial optimization, tensor-network machine learning, quantum circuit optimization using HPC, neural-network compression and mathematical structure of tensor networks.",
+      "official_url": "https://qml.cvc.uab.es/tn-workshop/",
+      "deadlines": [],
+      "notes": "Free workshop with livestream and planned YouTube recordings. Online viewers do not need to register; in-person participants are asked to RSVP for seating and catering. The programme lists speakers including Lukasz Cincio, Saeed Jahromi and David Pérez-García.",
+      "last_checked": "2026-11-29",
+      "verification_note": "Indexed content of the organizer's institutional workshop site confirms dates, venue, programme and participation arrangements; direct page retrieval timed out. No RSVP deadline was found.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
       "id": "icts-gapless-2026",
       "title": "Second ICTS-ICTP Advanced School and Conference on Quantum Matter – Correlated gapless phases",
       "start_date": "2026-12-07",
@@ -766,13 +794,13 @@
           "date": "2026-11-15",
           "time": null,
           "timezone": null,
-          "note": "",
-          "source_url": "https://www.tnsaa2026.qiqb.osaka-u.ac.jp/"
+          "note": "Original published cutoff; payment remains possible for already registered banquet participants as of 29 November 2026.",
+          "source_url": "https://www.tnsaa2026.qiqb.osaka-u.ac.jp/registration/"
         }
       ],
-      "notes": "Venue: RIKEN Center for Computational Science, Kobe.",
-      "last_checked": "2026-10-23",
-      "verification_note": "",
+      "notes": "General registration and contributed-presentation submissions are closed. The programme, including oral and poster assignments, is available at https://www.tnsaa2026.qiqb.osaka-u.ac.jp/program/. The poster session and banquet are at Kobe Portopia Hotel on 16 December. Although the published banquet payment deadline was 15 November, the organizer still accepts payment from participants already registered for the banquet; new banquet registrations are closed.",
+      "last_checked": "2026-11-29",
+      "verification_note": "Official overview, registration and programme pages checked on 29 November 2026. Dates, venue, submission and registration cutoffs, published schedule and limited late banquet payment confirmed; no revised payment cutoff is specified.",
       "published": true,
       "related_event_ids": []
     },
