@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1255,21 +1255,21 @@
           "date": "2026-12-20",
           "time": null,
           "timezone": null,
-          "note": "Revised shared NQS2027 registration deadline; form availability is not confirmed.",
+          "note": "Revised shared NQS2027 registration deadline; YITP account required.",
           "source_url": "https://indico.yukawa.kyoto-u.ac.jp/event/104/registrations/76/"
         },
         {
           "kind": "Abstract",
-          "date": "2026-11-15",
+          "date": "2026-12-20",
           "time": "23:59",
           "timezone": "Asia/Tokyo",
-          "note": "Shared NQS2027 call for abstracts.",
+          "note": "Shared NQS2027 call for abstracts reopened 1 December 2026.",
           "source_url": "https://indico.yukawa.kyoto-u.ac.jp/event/104/abstracts/"
         }
       ],
-      "notes": "The full programme runs from 8 February to 12 March, with a school on 8–13 February and a conference on 1–5 March. The shared registration page displays a revised deadline of 20 December 2026 and marks registration open, but also retains text saying the form is unavailable and will reopen later. Actual form availability is not confirmed. Abstract submissions remain closed.",
-      "last_checked": "2026-12-01",
-      "verification_note": "Official programme, registration and abstract pages checked 1 December. The registration cutoff has changed from 15 November to 20 December; the registration page has conflicting availability messages, so successful access to the form is not verified. The abstract call remains closed.",
+      "notes": "The full programme runs from 8 February to 12 March, with a school on 8–13 February and a conference on 1–5 March. The shared registration form is reported available by YITP, with a 20 December deadline. The shared abstract call reopened on 1 December and closes on 20 December at 23:59 JST. A YITP Indico account is required for registration; account approval takes approximately one business day.",
+      "last_checked": "2026-12-02",
+      "verification_note": "Official programme, registration and abstract pages checked 2 December. Both registration and the abstract call are explicitly open; the earlier contradictory registration notice has been removed. Registration requires login, so authenticated form access and submission were not tested.",
       "published": true,
       "related_event_ids": [
         "yitp-novel-school-2027",
@@ -1302,13 +1302,13 @@
           "date": "2026-12-20",
           "time": null,
           "timezone": null,
-          "note": "Revised shared NQS2027 registration deadline; form availability is not confirmed.",
+          "note": "Revised shared NQS2027 registration deadline; YITP account required.",
           "source_url": "https://indico.yukawa.kyoto-u.ac.jp/event/104/registrations/76/"
         }
       ],
-      "notes": "School week of the longer NQS2027 programme. The shared registration page displays a revised deadline of 20 December 2026 and marks registration open, but also retains text saying the form is unavailable and will reopen later. Actual form availability is not confirmed. Abstract submissions remain closed.",
-      "last_checked": "2026-12-01",
-      "verification_note": "Official programme, registration and abstract pages checked 1 December. The registration cutoff has changed from 15 November to 20 December; the registration page has conflicting availability messages, so successful access to the form is not verified. The abstract call remains closed.",
+      "notes": "School week of the longer NQS2027 programme. The shared registration form is reported available by YITP, with a 20 December deadline. The shared abstract call reopened on 1 December and closes on 20 December at 23:59 JST. A YITP Indico account is required for registration; account approval takes approximately one business day.",
+      "last_checked": "2026-12-02",
+      "verification_note": "Official programme, registration and abstract pages checked 2 December. Both registration and the abstract call are explicitly open; the earlier contradictory registration notice has been removed. Registration requires login, so authenticated form access and submission were not tested.",
       "published": true,
       "related_event_ids": [
         "yitp-novel-2027"
@@ -1665,21 +1665,21 @@
           "date": "2026-12-20",
           "time": null,
           "timezone": null,
-          "note": "Revised shared NQS2027 registration deadline; form availability is not confirmed.",
+          "note": "Revised shared NQS2027 registration deadline; YITP account required.",
           "source_url": "https://indico.yukawa.kyoto-u.ac.jp/event/104/registrations/76/"
         },
         {
           "kind": "Abstract",
-          "date": "2026-11-15",
+          "date": "2026-12-20",
           "time": "23:59",
           "timezone": "Asia/Tokyo",
-          "note": "Shared NQS2027 call for abstracts.",
+          "note": "Shared NQS2027 call for abstracts reopened 1 December 2026.",
           "source_url": "https://indico.yukawa.kyoto-u.ac.jp/event/104/abstracts/"
         }
       ],
-      "notes": "Conference week of the longer NQS2027 programme. The shared registration page displays a revised deadline of 20 December 2026 and marks registration open, but also retains text saying the form is unavailable and will reopen later. Actual form availability is not confirmed. Abstract submissions remain closed.",
-      "last_checked": "2026-12-01",
-      "verification_note": "Official programme, registration and abstract pages checked 1 December. The registration cutoff has changed from 15 November to 20 December; the registration page has conflicting availability messages, so successful access to the form is not verified. The abstract call remains closed.",
+      "notes": "Conference week of the longer NQS2027 programme. The shared registration form is reported available by YITP, with a 20 December deadline. The shared abstract call reopened on 1 December and closes on 20 December at 23:59 JST. A YITP Indico account is required for registration; account approval takes approximately one business day.",
+      "last_checked": "2026-12-02",
+      "verification_note": "Official programme, registration and abstract pages checked 2 December. Both registration and the abstract call are explicitly open; the earlier contradictory registration notice has been removed. Registration requires login, so authenticated form access and submission were not tested.",
       "published": true,
       "related_event_ids": [
         "yitp-novel-2027"
