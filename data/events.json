@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1590,6 +1590,14 @@
           "source_url": "https://qipconference.org/2027/"
         },
         {
+          "kind": "Financial support",
+          "date": "2026-12-08",
+          "time": null,
+          "timezone": null,
+          "note": "Students and postdocs may apply for a registration fee waiver and accommodation for up to seven days. Decisions are scheduled for 15 December 2026; applicants relying on support should await the fee waiver before registering.",
+          "source_url": "https://qipconference.org/2027/registration/"
+        },
+        {
           "kind": "Early-bird registration",
           "date": "2026-12-20",
           "time": "23:59",
@@ -1606,9 +1614,9 @@
           "source_url": "https://qipconference.org/2027/"
         }
       ],
-      "notes": "Venue: University Cultural Centre, National University of Singapore.",
-      "last_checked": "2026-10-23",
-      "verification_note": "",
+      "notes": "Registration is open; tutorials and AI day are a separate registration option. The accepted-talk list includes work on Heisenberg-model spectral gaps and quantum algorithms, and Haag duality in topologically ordered tensor-network models: https://qipconference.org/2027/accepted-papers/. Poster submissions are separate from talk submissions.",
+      "last_checked": "2026-12-03",
+      "verification_note": "Official homepage, submission call, registration page and accepted-paper list checked 3 December 2026. Financial support deadline is stated without a time or timezone on the registration page. Support application form could not be opened; no submission or registration was attempted.",
       "published": true,
       "related_event_ids": []
     },
