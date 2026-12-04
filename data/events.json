@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1050,6 +1050,51 @@
       "related_event_ids": []
     },
     {
+      "id": "tps-modern-numerical-methods-2027",
+      "title": "Progress of Modern Numerical Methods (TPS2027 Topical Symposium)",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "location": {
+        "city": "Hsinchu",
+        "country": "Taiwan",
+        "region": "Asia",
+        "venue": "National Tsing Hua University, Physics Building Room 620"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Tensor networks",
+        "Numerical methods",
+        "Quantum matter"
+      ],
+      "summary": "Topical symposium on modern computational quantum many-body methods, including DMRG, TRG, PEPS, quantum Monte Carlo and machine-learning methods for correlated matter.",
+      "official_url": "https://www.conf.tw/site/mypage.aspx?lang=en&pid=338&sid=1710",
+      "deadlines": [
+        {
+          "kind": "Fee waiver application (TPS2027)",
+          "date": "2026-12-18",
+          "time": null,
+          "timezone": null,
+          "note": "Annual meeting fee waiver for eligible abstract contributors and qualifying student presenters.",
+          "source_url": "https://www.conf.tw/site/mypage.aspx?lang=en&pid=124&sid=1710"
+        },
+        {
+          "kind": "Online registration (TPS2027)",
+          "date": "2027-01-04",
+          "time": null,
+          "timezone": null,
+          "note": "Annual meeting registration deadline, stated as 24:00 on 4 January; on-site registration from 19 January is also listed.",
+          "source_url": "https://www.conf.tw/site/mypage.aspx?lang=en&pid=124&sid=1710"
+        }
+      ],
+      "notes": "Scheduled 09:00–12:00 on 21 January within the Annual Meeting of the Physical Society of Taiwan (19–21 January). Annual meeting registration applies; no separate symposium registration or submission deadline is specified. Daily programme: https://tps2027.conf.tw/site/mypage.aspx?lang=en&pid=158&sid=1710.",
+      "last_checked": "2026-12-04",
+      "verification_note": "Official topical symposium listing, daily schedule, annual meeting homepage and registration information checked 4 December 2026. The general registration deadline is stated as 24:00 without an explicit timezone and is recorded as a date only. Detailed symposium speaker timetable not verified.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
       "id": "benasque-ultracold-school-2027",
       "title": "Winter School on Ultracold Quantum Many-Body Systems",
       "start_date": "2027-01-24",
@@ -1982,6 +2027,34 @@
       "notes": "Meeting registration is also hosted at https://indico.physik.uni-muenchen.de/event/755/.",
       "last_checked": "2026-10-24",
       "verification_note": "",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "tuebingen-locality-many-body-2027",
+      "title": "Locality in quantum many-body systems: Lieb-Robinson bounds and related methods",
+      "start_date": "2027-03-22",
+      "end_date": "2027-03-26",
+      "location": {
+        "city": "Tübingen",
+        "country": "Germany",
+        "region": "Europe",
+        "venue": "University of Tübingen"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Quantum matter",
+        "Dynamics & open systems",
+        "Quantum information"
+      ],
+      "summary": "Workshop on locality and Lieb-Robinson bounds in quantum many-body systems, with theoretical talks, a guest lecture on ultracold Rydberg gases and a lecture on formalization of quantum information theory.",
+      "official_url": "https://sites.google.com/view/locality-workshop/home",
+      "deadlines": [],
+      "notes": "Registration is mandatory and free; the organizer provides a registration form where participants can indicate interest in presenting a poster. Invited speakers include Angela Capel, Chi-Fang Chen, Wojciech de Roeck, Kaden Hazzard, Tomotaka Kuwahara, Andrew Lucas and Bruno Nachtergaele.",
+      "last_checked": "2026-12-04",
+      "verification_note": "Organizer Marius Lemm's workshop page checked 4 December 2026; dates, university, speaker list, registration terms and poster procedure confirmed. No separate registration or poster deadline is listed; form access and capacity not verified. IAMP listing also confirms dates.",
       "published": true,
       "related_event_ids": []
     },
