@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1884,11 +1884,12 @@
         }
       ],
       "notes": "Long research programme with individual workshops; the full date range is the programme window.",
-      "last_checked": "2026-10-23",
-      "verification_note": "",
+      "last_checked": "2026-12-05",
+      "verification_note": "Programme dates and scope rechecked; existing application deadline retained from prior verification, not independently rechecked on 5 December.",
       "published": true,
       "related_event_ids": [
-        "ipam-response-2027"
+        "ipam-response-2027",
+        "ipam-algebraic-varieties-2027"
       ]
     },
     {
@@ -2535,6 +2536,35 @@
       "verification_note": "Official CIRM event page confirms 24–28 May 2027, scientific scope, organizing team, and pre-registration link. Speakers and application deadline are not yet announced.",
       "published": true,
       "related_event_ids": []
+    },
+    {
+      "id": "ipam-algebraic-varieties-2027",
+      "title": "Algebraic Varieties and Electronic Structure",
+      "start_date": "2027-05-24",
+      "end_date": "2027-05-27",
+      "location": {
+        "city": "Los Angeles",
+        "country": "United States",
+        "region": "North America",
+        "venue": "IPAM, University of California, Los Angeles"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Numerical methods",
+        "Quantum matter"
+      ],
+      "summary": "Mathematical structures and computational approaches for correlated electronic systems, including tensor representations of many-body wave functions, representation theory, spin-adapted coupled-cluster varieties and polynomial optimization.",
+      "official_url": "https://www.ipam.ucla.edu/programs/workshops/workshop-iv-algebraic-varieties-and-electronic-structure/",
+      "deadlines": [],
+      "notes": "Workshop IV of the Numerical Algebraic Geometry and Correlated Electrons programme. The organizer plans a poster session and will invite registered participants to contribute.",
+      "last_checked": "2026-12-05",
+      "verification_note": "Official workshop and parent programme pages confirm dates and scope. The application/registration tab could not be retrieved; no registration, support or poster cutoff was verified.",
+      "published": true,
+      "related_event_ids": [
+        "ipam-algebra-electrons-2027"
+      ]
     },
     {
       "id": "swissmap-open-2027",
@@ -3288,6 +3318,33 @@
       "notes": "Seminar and focused workshop; detailed session dates are not yet verified.",
       "last_checked": "2026-10-23",
       "verification_note": "Dates and title confirmed on the institutional calendar; detailed programme and participation deadlines remain unverified.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "ictp-taming-complexity-2027",
+      "title": "Joint ICTP-WE Heraeus Advanced School and Conference on Taming Complexity in Interacting Quantum Systems",
+      "start_date": "2027-11-29",
+      "end_date": "2027-12-10",
+      "location": {
+        "city": "Trieste",
+        "country": "Italy",
+        "region": "Europe",
+        "venue": "Budinich Lecture Hall, ICTP"
+      },
+      "formats": [
+        "School",
+        "Conference"
+      ],
+      "topics": [
+        "Quantum matter"
+      ],
+      "summary": "Advanced school and conference on complexity in interacting quantum systems, organized by Aavishkar Patel, Fakher Assaad, Subhro Bhattacharjee, Subir Sachdev and Yasir Iqbal with ICTP.",
+      "official_url": "https://indico.ictp.it/event/11589/",
+      "deadlines": [],
+      "notes": "The organizer currently lists a single combined date range.",
+      "last_checked": "2026-12-05",
+      "verification_note": "ICTP event page confirms dates, venue, title and organizers. Detailed scientific programme, separate school/conference dates and application deadlines have not been announced on the page; tensor-network content is not yet confirmed.",
       "published": true,
       "related_event_ids": []
     },
