@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1109,14 +1109,33 @@
         "School"
       ],
       "topics": [
-        "Quantum matter"
+        "Quantum matter",
+        "Tensor networks",
+        "Dynamics & open systems"
       ],
-      "summary": "Winter school on ultracold quantum many-body systems, organized by A. Celi, P. Massignan, Q. Redon and L. Tarruell.",
-      "official_url": "https://www.benasque.org/new_general/cgi-bin/years.pl?ano=2027",
-      "deadlines": [],
-      "notes": "",
-      "last_checked": "2026-10-25",
-      "verification_note": "Title, inclusive dates and organizers confirmed from the Science Center's 2027 calendar. A dedicated 2027 event page, programme and participation deadlines were not verified.",
+      "summary": "Third winter school for early-career researchers on ultracold quantum many-body systems, including tensor networks, quantum simulation, driven-dissipative systems, optical lattices, Rydberg atoms and fermionic quantum computing.",
+      "official_url": "https://www.benasque.org/2027uqms/",
+      "deadlines": [
+        {
+          "kind": "Application",
+          "date": "2026-12-11",
+          "time": null,
+          "timezone": null,
+          "note": "The school page and application form use the same date for application/registration.",
+          "source_url": "https://www.benasque.org/2027uqms/cgi-bin/appl.pl"
+        },
+        {
+          "kind": "Accommodation booking",
+          "date": "2027-01-15",
+          "time": null,
+          "timezone": null,
+          "note": "Organizer accommodation booking cutoff.",
+          "source_url": "https://www.benasque.org/2027uqms/"
+        }
+      ],
+      "notes": "Lecturers include Mari Carmen Bañuls. Participants are expected to arrive on 24 January and leave on 30 January; lectures run 25–29 January. The registration fee is EUR 350, including organized bus transport, welcome dinner and coffee breaks.",
+      "last_checked": "2026-12-06",
+      "verification_note": "Dedicated organizer page and application form checked 6 December 2026: dates, venue, lecturers, scope and application deadline confirmed. Accommodation booking closes 15 January. No deadline times are stated; the application form is visible but submission was not tested. Detailed lecture timetable is not yet available.",
       "published": true,
       "related_event_ids": []
     },
