@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1681,6 +1681,43 @@
       "notes": "Registration is open; tutorials and AI day are a separate registration option. The accepted-talk list includes work on Heisenberg-model spectral gaps and quantum algorithms, and Haag duality in topologically ordered tensor-network models: https://qipconference.org/2027/accepted-papers/. Poster submissions are separate from talk submissions.",
       "last_checked": "2026-12-03",
       "verification_note": "Official homepage, submission call, registration page and accepted-paper list checked 3 December 2026. Financial support deadline is stated without a time or timezone on the registration page. Support application form could not be opened; no submission or registration was attempted.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "compphys-spring-school-2027",
+      "title": "Computational Physics Spring School 2027",
+      "start_date": "2027-02-28",
+      "end_date": "2027-03-04",
+      "location": {
+        "city": "Naha",
+        "country": "Japan",
+        "region": "Asia",
+        "venue": "Okinawa Ken Seinen Kaikan"
+      },
+      "formats": [
+        "School"
+      ],
+      "topics": [
+        "Tensor networks",
+        "Numerical methods",
+        "Quantum information"
+      ],
+      "summary": "Training for graduate students and early-career researchers in computational physics, including tensor renormalization group lectures by Satoshi Morita, lattice field theory, quantum computing and other numerical methods. An alternative three-day hands-on hackathon focuses on agentic coding for computational physics.",
+      "official_url": "https://compphysschool.github.io/2027/en/",
+      "deadlines": [
+        {
+          "kind": "In-person registration",
+          "date": "2027-01-31",
+          "time": null,
+          "timezone": null,
+          "note": "Includes hackathon and poster participation; first come, first served and may close earlier at capacity.",
+          "source_url": "https://compphysschool.github.io/2027/en/registration.html"
+        }
+      ],
+      "notes": "Free in-person and online participation. Lectures are in Japanese unless marked otherwise; the in-person hackathon (1–3 March) is in English and runs in parallel with lectures. Online registration remains open until shortly before the school; no precise cutoff is given. Travel support is undecided.",
+      "last_checked": "2026-12-07",
+      "verification_note": "Dates, venue, planned lectures, language, hackathon and registration details checked on the organizer's English website and registration page. Timetable remains provisional; registration form submission was not tested.",
       "published": true,
       "related_event_ids": []
     },
