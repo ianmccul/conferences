@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -2968,6 +2968,33 @@
       "related_event_ids": []
     },
     {
+      "id": "sqai-academic-2027",
+      "title": "SQAI-A 2027: Academic Conference (International Summit on Quantum and Artificial Intelligence)",
+      "start_date": "2027-07-20",
+      "end_date": "2027-07-20",
+      "location": {
+        "city": "Taipei",
+        "country": "Taiwan",
+        "region": "Asia",
+        "venue": "National Taiwan University (exact venue pending confirmation)"
+      },
+      "formats": [
+        "Conference"
+      ],
+      "topics": [
+        "Quantum information",
+        "Numerical methods"
+      ],
+      "summary": "Academic track of the fourth SQAI summit, with peer-reviewed research on quantum computing, quantum machine learning, hybrid classical-quantum methods, quantum-inspired classical AI and benchmarking.",
+      "official_url": "https://www.sqai.org/2027/cfp/",
+      "deadlines": [],
+      "notes": "The academic conference is scheduled for 20 July; the separate industry expo and capital summit follow on 21–22 July. Submission deadlines, registration fees and publication details are being finalized. The overall summit advertises in-person and livestreamed sessions; academic-track remote participation details are not yet specified. Programme: https://www.sqai.org/2027/program/.",
+      "last_checked": "2026-12-09",
+      "verification_note": "Official summit and programme pages and call for papers confirm the academic-track date, planned university venue and scope. Exact room, speakers, submission and registration arrangements remain unconfirmed.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
       "id": "yitp-rims-mpes-2027",
       "title": "Mathematical Physics of Extensive Systems: Classical and Quantum",
       "start_date": "2027-07-26",
@@ -3059,11 +3086,19 @@
           "timezone": null,
           "note": "",
           "source_url": "https://www.benasque.org/2027etqm/"
+        },
+        {
+          "kind": "Accommodation booking",
+          "date": "2027-08-06",
+          "time": null,
+          "timezone": null,
+          "note": "Accommodation booking cutoff listed by the organizer.",
+          "source_url": "https://www.benasque.org/2027etqm/"
         }
       ],
       "notes": "One-week and two-week attendance options are listed.",
-      "last_checked": "2026-11-18",
-      "verification_note": "Organizer's 2027 calendar, individual meeting page and application form checked 18 November 2026: event moved from 14–27 February to 15–28 August; abstract and application deadlines consequently changed from 24/30 January to 24/30 July. Source gives dates only, without cutoff times. Detailed programme is not yet posted.",
+      "last_checked": "2026-12-09",
+      "verification_note": "Organizer's current calendar and individual event page checked 9 December 2026: event dates 15–28 August and abstract/application cutoffs 24/30 July reconfirmed; accommodation booking cutoff is 6 August. Detailed programme remains unavailable; deadline times are not stated. Form submission was not tested.",
       "published": true,
       "related_event_ids": []
     },
@@ -3150,6 +3185,33 @@
       "related_event_ids": [
         "ykis-2027"
       ]
+    },
+    {
+      "id": "aqis-2027",
+      "title": "27th Asian Quantum Information Science Conference (AQIS 2027)",
+      "start_date": "2027-08-23",
+      "end_date": "2027-08-27",
+      "location": {
+        "city": "Tsukuba",
+        "country": "Japan",
+        "region": "Asia",
+        "venue": "University of Tsukuba"
+      },
+      "formats": [
+        "Conference"
+      ],
+      "topics": [
+        "Quantum information",
+        "Numerical methods"
+      ],
+      "summary": "Regional quantum information conference covering quantum computation and simulation, algorithms, complexity, quantum information theory and methods for mitigating decoherence, alongside other quantum information science topics.",
+      "official_url": "https://q-portal.riken.jp/?lang=en",
+      "deadlines": [],
+      "notes": "The announcement describes invited talks, contributed oral presentations and posters. Submission and registration deadlines are not verified.",
+      "last_checked": "2026-12-09",
+      "verification_note": "Dates, title and university venue confirmed in indexed RIKEN Q-Portal institutional listing (dated 7 September 2026), corroborated by the public announcement at https://www.quantiki.org/conference/27th-asian-quantum-information-science-conference. The conference series site https://aqis-conf.org/ still redirects to the 2026 edition; the portal did not expose readable direct page content. The detailed programme, exact room and deadlines remain unverified.",
+      "published": true,
+      "related_event_ids": []
     },
     {
       "id": "saifr-many-body-dynamics-2027",
