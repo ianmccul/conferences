@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1291,6 +1291,58 @@
       "notes": "",
       "last_checked": "2026-10-26",
       "verification_note": "Dates, venue, scope and event-specific application date verified. The general Aspen winter listing gives 15 September for February events, while this event's own page says 30 September; the event-specific date is recorded. No other deadline verified.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "obergurgl-quantum-matter-2027",
+      "title": "Quantum Matter 2027: Correlated and Entangled Quantum Matter – From Atoms to Bulk",
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-13",
+      "location": {
+        "city": "Obergurgl",
+        "country": "Austria",
+        "region": "Europe",
+        "venue": "University Center Obergurgl, University of Innsbruck"
+      },
+      "formats": [
+        "Conference"
+      ],
+      "topics": [
+        "Entanglement",
+        "Quantum matter"
+      ],
+      "summary": "Conference on entanglement in correlated electron systems and cold-atom simulators, including quantum Fisher information, topological order, many-body localization, strange metallicity and unconventional superconductivity.",
+      "official_url": "https://ritschgroup.uibk.ac.at/quantummatter2027/index.htm",
+      "deadlines": [
+        {
+          "kind": "Application",
+          "date": "2026-12-15",
+          "time": null,
+          "timezone": null,
+          "note": "Selective admission; approximately 100 participants.",
+          "source_url": "https://ritschgroup.uibk.ac.at/quantummatter2027/application.htm"
+        },
+        {
+          "kind": "Abstract submission",
+          "date": "2026-12-15",
+          "time": null,
+          "timezone": null,
+          "note": "Poster abstracts are submitted with applications; up to 20 are selected for short oral presentations.",
+          "source_url": "https://ritschgroup.uibk.ac.at/quantummatter2027/application.htm"
+        },
+        {
+          "kind": "Payment",
+          "date": "2026-12-31",
+          "time": null,
+          "timezone": null,
+          "note": "Payment details are provided on acceptance.",
+          "source_url": "https://ritschgroup.uibk.ac.at/quantummatter2027/application.htm"
+        }
+      ],
+      "notes": "The organizer lists applications as open. The conference package is EUR 1,650 (EUR 1,430 for master's and PhD students), including shared accommodation, half board and round-trip transport from Innsbruck. Oral presentation selections are expected in early January 2027.",
+      "last_checked": "2026-12-10",
+      "verification_note": "Official conference overview and application page checked 10 December 2026; dates, venue, scope, capacity, fees and all three date-only deadlines confirmed. Application submission was not tested; the detailed scientific schedule is unverified.",
       "published": true,
       "related_event_ids": []
     },
