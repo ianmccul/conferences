@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1079,6 +1079,35 @@
       "related_event_ids": []
     },
     {
+      "id": "bangkok-discrete-geometry-dynamics-2027",
+      "title": "9th Bangkok Workshop on Discrete Geometry, Dynamics and Statistics",
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-22",
+      "location": {
+        "city": "Bangkok",
+        "country": "Thailand",
+        "region": "Asia",
+        "venue": "ThaiHECAP Center, Department of Physics, Chulalongkorn University (SCI 26 / Anyamanee Building)"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Tensor networks",
+        "Quantum matter",
+        "Dynamics & open systems",
+        "Gauge theories"
+      ],
+      "summary": "Mathematical statistical physics of discrete systems, including tensor networks and random matrices, equilibrium and nonequilibrium lattice models, spin chains, many-body thermalization, conformal field theory and lattice gauge theory.",
+      "official_url": "https://www.thaihep.phys.sc.chula.ac.th/BKK2027DSCR/",
+      "deadlines": [],
+      "notes": "Self-funded participation; the registration form accepts contributed-talk titles and abstracts. Optional informal research residence before and after the workshop is distinct from the five-day meeting.",
+      "last_checked": "2026-12-11",
+      "verification_note": "Official overview, arrival instructions, registration form and schedule checked 11 December 2026. Dates, venue and scope verified; the registration form is visible but submission was not tested. No registration cutoff is stated and the detailed schedule is not yet announced.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
       "id": "tps-modern-numerical-methods-2027",
       "title": "Progress of Modern Numerical Methods (TPS2027 Topical Symposium)",
       "start_date": "2027-01-21",
@@ -1687,6 +1716,43 @@
       "notes": "Confirmed speakers include Aditi Mitra, Linnea Grans-Samuelsson, Yugo Takada and others.",
       "last_checked": "2026-11-13",
       "verification_note": "University of Sydney's official workshop page confirms title, inclusive dates, Coogee venue, format, and listed speakers. Registration arrangements, detailed schedule, and participation deadlines are not yet published.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "bangkok-quantum-information-many-body-2027",
+      "title": "1st Bangkok Workshop on Quantum Information and Many-Body Systems",
+      "start_date": "2027-02-15",
+      "end_date": "2027-02-19",
+      "location": {
+        "city": "Bangkok",
+        "country": "Thailand",
+        "region": "Asia",
+        "venue": "Department of Physics, Chulalongkorn University, Tab Nilanidhi Building, Multipurpose Room (1st floor)"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Quantum information",
+        "Quantum matter",
+        "Numerical methods"
+      ],
+      "summary": "Workshop on quantum many-body simulation, quantum algorithms and learning, measurement theory, error correction, noise mitigation and topological order, with interactive contributed talks.",
+      "official_url": "https://www.thaihep.phys.sc.chula.ac.th/BKK2027QIMB/",
+      "deadlines": [
+        {
+          "kind": "Registration",
+          "date": "2026-12-30",
+          "time": null,
+          "timezone": null,
+          "note": "Contributed-talk title and abstract may be included in the registration form; no separate cutoff specified.",
+          "source_url": "https://www.thaihep.phys.sc.chula.ac.th/BKK2027QIMB/"
+        }
+      ],
+      "notes": "No registration fee; participants fund their own travel and accommodation. The organizers provide coffee breaks and a banquet. Optional informal research residence before and after the workshop is distinct from the workshop itself.",
+      "last_checked": "2026-12-11",
+      "verification_note": "Official workshop overview, registration form and schedule checked 11 December 2026. Dates, venue, scope, fee policy and registration deadline confirmed; no cutoff hour specified. Form is visible but submission was not tested, and the detailed schedule remains unannounced.",
       "published": true,
       "related_event_ids": []
     },
