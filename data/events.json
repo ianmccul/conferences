@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -2091,6 +2091,7 @@
       "verification_note": "Programme dates and scope rechecked; existing application deadline retained from prior verification, not independently rechecked on 5 December.",
       "published": true,
       "related_event_ids": [
+        "ipam-extended-systems-2027",
         "ipam-response-2027",
         "ipam-algebraic-varieties-2027"
       ]
@@ -2511,6 +2512,44 @@
       ]
     },
     {
+      "id": "ipam-extended-systems-2027",
+      "title": "Extended Systems and Boundary Conditions",
+      "start_date": "2027-04-19",
+      "end_date": "2027-04-22",
+      "location": {
+        "city": "Los Angeles",
+        "country": "United States",
+        "region": "North America",
+        "venue": "IPAM, University of California, Los Angeles"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Numerical methods",
+        "Quantum matter"
+      ],
+      "summary": "Workshop on numerical algebraic geometry and correlated electronic structure in extended and periodic systems, including symmetric tensor representations of wavefunctions and electron repulsion integrals, efficient tensor computation and storage, coupled cluster methods and quantum embedding.",
+      "official_url": "https://www.ipam.ucla.edu/programs/workshops/workshop-ii-extended-systems-and-boundary-conditions/",
+      "deadlines": [
+        {
+          "kind": "Financial support (priority)",
+          "date": "2027-02-19",
+          "time": null,
+          "timezone": null,
+          "note": "Priority consideration for financial support, especially for early-career researchers; not a general registration deadline.",
+          "source_url": "https://www.ipam.ucla.edu/programs/workshops/workshop-ii-extended-systems-and-boundary-conditions/?tab=application-registration"
+        }
+      ],
+      "notes": "Workshop II of Numerical Algebraic Geometry and Correlated Electrons. A poster session is planned. Published registration fees include USD 75 for faculty, USD 50 for postdocs, USD 25 for graduate students and USD 10 for remote participants (https://docs.ipam.ucla.edu/today/helper_fee.php?pc=ALGWS2). In-person capacity may be limited.",
+      "last_checked": "2026-12-12",
+      "verification_note": "Official workshop overview, programme activities, registration instructions and fee table checked 12 December 2026. Dates, scope, funding priority deadline and fee categories confirmed. No separate registration or poster cutoff was listed; registration form requires JavaScript and submission was not tested. Specific room and detailed timetable unverified.",
+      "published": true,
+      "related_event_ids": [
+        "ipam-algebra-electrons-2027"
+      ]
+    },
+    {
       "id": "ectstar-qsg-2027",
       "title": "Quantum Science Generation 2027",
       "start_date": "2027-05-03",
@@ -2678,9 +2717,9 @@
           "source_url": "https://www.oist.jp/conference/qunew-2027"
         }
       ],
-      "notes": "Submission opened 12 October 2026; acceptance notices are scheduled for 31 January 2027, and general registration is scheduled to open 1 February 2027. Registration fees have not yet been announced.",
-      "last_checked": "2026-11-05",
-      "verification_note": "Dates, OIST venue, thematic scope and the 12 December 2026 AoE submission date confirmed on the official OIST event site and OIST workshop calendar. The page provides no exact submission cutoff time; registration is planned to open 1 February 2027.",
+      "notes": "Submission opened 12 October 2026; acceptance notices are scheduled for 31 January 2027, and general registration is scheduled to open 1 February 2027. The published registration fee is JPY 75,000. A tentative timetable and invited-speaker list are available on the official site.",
+      "last_checked": "2026-12-12",
+      "verification_note": "Official OIST event page and workshop calendar checked 12 December 2026. Dates, campus venue, thematic scope, JPY 75,000 fee, tentative timetable and 12 December AoE submission date confirmed. No exact cutoff clock time is given; general registration is scheduled to open 1 February 2027. Application submission not tested.",
       "published": true,
       "related_event_ids": []
     },
