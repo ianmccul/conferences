@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -2095,6 +2095,49 @@
         "ipam-response-2027",
         "ipam-algebraic-varieties-2027"
       ]
+    },
+    {
+      "id": "jkt-sces-2027",
+      "title": "The 25th Japan-Korea-Taiwan Symposium on Strongly Correlated Electron Systems (JKT25)",
+      "start_date": "2027-03-11",
+      "end_date": "2027-03-13",
+      "location": {
+        "city": "Kashiwa",
+        "country": "Japan",
+        "region": "Asia",
+        "venue": "Lecture Room, 6F, Building A, Institute for Solid State Physics, University of Tokyo, Kashiwa Campus"
+      },
+      "formats": [
+        "Conference"
+      ],
+      "topics": [
+        "Quantum matter"
+      ],
+      "summary": "Regional symposium on strongly correlated electron systems, bringing together the Japanese, Korean and Taiwanese research communities.",
+      "official_url": "https://www.r5.div.jps.or.jp/the-25th-japan-korea-taiwan-symposium-on-strongly-correlated-electron-systems-jkt25/",
+      "deadlines": [
+        {
+          "kind": "Registration",
+          "date": "2027-01-20",
+          "time": null,
+          "timezone": null,
+          "note": "",
+          "source_url": "https://www.r5.div.jps.or.jp/the-25th-japan-korea-taiwan-symposium-on-strongly-correlated-electron-systems-jkt25/"
+        },
+        {
+          "kind": "Abstract submission",
+          "date": "2027-01-20",
+          "time": null,
+          "timezone": null,
+          "note": "",
+          "source_url": "https://www.r5.div.jps.or.jp/the-25th-japan-korea-taiwan-symposium-on-strongly-correlated-electron-systems-jkt25/"
+        }
+      ],
+      "notes": "Dedicated symposium website: https://yokamoto.issp.u-tokyo.ac.jp/JKT25/index.html.",
+      "last_checked": "2026-12-13",
+      "verification_note": "Physical Society of Japan Division 5 announcement dated 8 December 2026 confirms title, dates, venue and both deadlines. The dedicated ISSP symposium website could not be retrieved; detailed programme, fees and submission arrangements are unverified.",
+      "published": true,
+      "related_event_ids": []
     },
     {
       "id": "leshouches-quantum-fluids-2027",
