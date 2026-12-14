@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1215,12 +1215,12 @@
         "Quantum matter",
         "Numerical methods"
       ],
-      "summary": "Workshop connecting Ising field theory with conformal field theory, integrability and simulation, organized by Barak Gabai and Joseph Dominicus Lap.",
+      "summary": "Workshop on Ising field theory in 1+1 and 2+1 dimensions, connecting conformal field theory and bootstrap methods, integrability, numerical and quantum simulation, confinement, scattering and false vacuum decay.",
       "official_url": "https://bernoulli.epfl.ch/programs/ising-field-theory-cft-integrability-and-simulation/",
       "deadlines": [],
-      "notes": "Part of the Bernoulli Center's 2027 internal programme.",
-      "last_checked": "2026-10-28",
-      "verification_note": "Organizer programme confirms the title, 25–29 January 2027 dates, Bernoulli Center venue and organizing team. Detailed agenda, participation arrangements and deadlines were not confirmed.",
+      "notes": "Part of the Bernoulli Center's 2027 internal programme. Attendance is free; the organizer's Indico overview lists registration as open: https://indico.epfl.ch/event/36/.",
+      "last_checked": "2026-12-14",
+      "verification_note": "Bernoulli Center programme and linked Indico overview checked 14 December 2026; dates, venue, scope and free registration confirmed. The registration page did not expose a cutoff or form details; programme and confirmed speakers are forthcoming.",
       "published": true,
       "related_event_ids": []
     },
@@ -1254,9 +1254,9 @@
           "source_url": "https://www.ipam.ucla.edu/programs/workshops/the-quantum-monte-carlo-sign-problem-structure-complexity-and-new-directions/?tab=application-registration"
         }
       ],
-      "notes": "A poster session is planned; registered participants will receive the poster call.",
-      "last_checked": "2026-10-23",
-      "verification_note": "No separate general registration or poster deadline was verified.",
+      "notes": "A poster session is planned; registered participants will receive the poster call. Published fees are USD 75 for faculty and government/military participants, USD 50 for postdocs, USD 25 for graduate students, USD 100 for industry and USD 10 for remote participants. Fees: https://docs.ipam.ucla.edu/today/helper_fee.php?pc=QMS2027. In-person registration may be limited by capacity.",
+      "last_checked": "2026-12-14",
+      "verification_note": "Official workshop overview, registration guidance and linked fee table checked 14 December 2026; dates, scope, financial support priority deadline and fee categories including remote participation confirmed. Registration submission, remote session coverage and separate general registration or poster deadlines were not verified.",
       "published": true,
       "related_event_ids": []
     },
