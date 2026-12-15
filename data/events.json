@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1003,6 +1003,34 @@
       "notes": "For graduate students, advanced undergraduates and postdocs. No registration fee for accepted participants. Student travel support of NT$10,000 per participant excludes NTHU and NYCU students and requires attendance for the full school. Listed lecturers: Xiao-Gang Wen, Gil Young Cho, Pin-Jui Hsu, Ryohei Kobayashi, Rina Tazai and Atsushi Fujimori. Kobayashi is scheduled for two nonperturbative many-body lectures (11–12 January), and Tazai for two lectures on unconventional correlated electron phases (13–14 January). Participants are encouraged to present posters on Wednesday; organizers will select five or six Friday oral presentations. Timetable: https://indico.phys.nthu.edu.tw/event/243/timetable/?view=indico_weeks_view.",
       "last_checked": "2026-12-01",
       "verification_note": "Official overview and timetable checked 1 December: Chang-Tse Hsieh is no longer listed; Rina Tazai is now listed without a tentative marker and has scheduled lectures, as does Ryohei Kobayashi. Application deadline, venue and support terms unchanged. No separate poster or oral application deadline is specified.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "kias-computational-many-body-school-2027",
+      "title": "Computational Quantum Many-Body Theory School 2027",
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-13",
+      "location": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "region": "Asia",
+        "venue": "Korea Institute for Advanced Study (KIAS), Building 1, Room 1503"
+      },
+      "formats": [
+        "School"
+      ],
+      "topics": [
+        "Tensor networks",
+        "Quantum matter",
+        "Numerical methods"
+      ],
+      "summary": "Winter school on computational approaches to quantum many-body physics, with lectures on tensor networks, neural quantum states and multireference quantum chemistry methods, including theoretical foundations and research applications.",
+      "official_url": "https://symposia.kias.re.kr/cqmts2027",
+      "deadlines": [],
+      "notes": "Free participation. The organizer invites participants to share their experiences of using AI in research; prospective presenters can indicate interest in the registration form: https://symposia.kias.re.kr/cqmts2027/register. The announcement is primarily in Korean; lecture language is not specified.",
+      "last_checked": "2026-12-15",
+      "verification_note": "KIAS conference portal and indexed official school and registration pages confirm dates, venue, topics, fee and registration form. The direct overview returned no readable text; registration cutoff, lecture language, detailed timetable and form submission availability were not verified.",
       "published": true,
       "related_event_ids": []
     },
