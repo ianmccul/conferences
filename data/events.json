@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -588,9 +588,9 @@
       "summary": "Computer-science-oriented tensor-network workshop with introductory and hands-on sessions, combinatorial optimization, tensor-network machine learning, quantum circuit optimization using HPC, neural-network compression and mathematical structure of tensor networks.",
       "official_url": "https://qml.cvc.uab.es/tn-workshop/",
       "deadlines": [],
-      "notes": "Free workshop with livestream and planned YouTube recordings. Online viewers do not need to register; in-person participants are asked to RSVP for seating and catering. The programme lists speakers including Lukasz Cincio, Saeed Jahromi and David Pérez-García.",
-      "last_checked": "2026-11-29",
-      "verification_note": "Indexed content of the organizer's institutional workshop site confirms dates, venue, programme and participation arrangements; direct page retrieval timed out. No RSVP deadline was found.",
+      "notes": "Workshop concluded. Organizer's open archive links public slides, companion code/notebooks and recorded sessions on YouTube. Some slides are not public and some resources are still forthcoming. The programme includes Lukasz Cincio, Saeed Jahromi and David Pérez-García.",
+      "last_checked": "2026-12-16",
+      "verification_note": "Indexed official workshop site checked 16 December 2026 confirms the public archive and closed registration. Direct page retrieval remains inaccessible; individual downloads and videos were not independently tested.",
       "published": true,
       "related_event_ids": []
     },
@@ -1833,12 +1833,12 @@
           "date": "2026-12-08",
           "time": null,
           "timezone": null,
-          "note": "Students and postdocs may apply for a registration fee waiver and accommodation for up to seven days. Decisions are scheduled for 15 December 2026; applicants relying on support should await the fee waiver before registering.",
+          "note": "Students and postdocs may apply for a registration fee waiver and accommodation for up to seven days. Decisions expected around or shortly after 15 December 2026; applicants relying on support should await the fee waiver before registering.",
           "source_url": "https://qipconference.org/2027/registration/"
         },
         {
           "kind": "Early-bird registration",
-          "date": "2026-12-20",
+          "date": "2026-12-31",
           "time": "23:59",
           "timezone": "AoE",
           "note": "",
@@ -1854,8 +1854,8 @@
         }
       ],
       "notes": "Registration is open; tutorials and AI day are a separate registration option. The accepted-talk list includes work on Heisenberg-model spectral gaps and quantum algorithms, and Haag duality in topologically ordered tensor-network models: https://qipconference.org/2027/accepted-papers/. Poster submissions are separate from talk submissions.",
-      "last_checked": "2026-12-03",
-      "verification_note": "Official homepage, submission call, registration page and accepted-paper list checked 3 December 2026. Financial support deadline is stated without a time or timezone on the registration page. Support application form could not be opened; no submission or registration was attempted.",
+      "last_checked": "2026-12-16",
+      "verification_note": "Official homepage and registration page checked 16 December 2026: early-bird deadline extended from 20 to 31 December (23:59 AoE per homepage); final registration deadline unchanged. Financial support decision timing is approximate. Accepted poster list is now published: https://qipconference.org/2027/accepted-posters/. Submission call and accepted-talk list were checked on 3 December; registration transaction not tested.",
       "published": true,
       "related_event_ids": []
     },
@@ -2371,21 +2371,31 @@
         "city": "Ghent",
         "country": "Belgium",
         "region": "Europe",
-        "venue": "Ghent University (exact venue not verified)"
+        "venue": "Saint Peter's Abbey (Sint-Pietersabdij), Sint-Pietersplein 9"
       },
       "formats": [
-        "School"
+        "School",
+        "Workshop"
       ],
       "topics": [
         "Tensor networks",
         "Numerical methods"
       ],
-      "summary": "Doctoral seasonal school devoted to projected entangled pair states (PEPS).",
+      "summary": "Meeting on theoretical, algorithmic and computational advances in tensor-network methods for two-dimensional quantum systems, with an emphasis on projected entangled pair states (PEPS). Also listed as a doctoral seasonal school by Ghent University.",
       "official_url": "https://indico.global/event/18281/",
-      "deadlines": [],
-      "notes": "Listed among specialist courses organized or co-organized by Ghent University's Doctoral School. External participation arrangements have not been verified.",
-      "last_checked": "2026-12-08",
-      "verification_note": "Title, dates and school format confirmed on the official institutional course listing: https://www.ugent.be/doctoralschool/en/doctoraltraining/courses/specialistcourses/overview. The linked Indico event could not be retrieved; exact venue, programme and deadlines remain unverified.",
+      "deadlines": [
+        {
+          "kind": "Registration",
+          "date": "2027-01-31",
+          "time": null,
+          "timezone": null,
+          "note": "Registration fee €150.",
+          "source_url": "https://indico.global/event/18281/overview"
+        }
+      ],
+      "notes": "Organizer overview lists open registration and a €150 fee covering conference materials and coffee breaks. Organizing committee: Sander De Meyer, Adwait Naravane, Jutho Haegeman, Karel Van Acoleyen and Frank Verstraete.",
+      "last_checked": "2026-12-16",
+      "verification_note": "Indexed official Indico overview checked 16 December 2026 confirms venue, research scope, fee, registration status and date-only deadline. Direct retrieval remains inaccessible; detailed timetable, registration form and any eligibility restrictions not verified. School classification also supported by the Ghent University doctoral course listing: https://www.ugent.be/doctoralschool/en/doctoraltraining/courses/specialistcourses/overview.",
       "published": true,
       "related_event_ids": []
     },
