@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -3640,16 +3640,83 @@
       "topics": [
         "Quantum matter",
         "Numerical methods",
-        "Dynamics & open systems"
+        "Dynamics & open systems",
+        "Tensor networks",
+        "Entanglement"
       ],
-      "summary": "Two-week programme on continuum and lattice quantum simulation with long-range and light-mediated interactions. The first week focuses on computational methods and machine-learning-assisted analysis; the second covers dipolar gases and cavity QED, including nonequilibrium phenomena.",
+      "summary": "Two-week programme on quantum simulation of matter with long-range and light-mediated interactions, comprising a computational school and an international conference on theory and experiment.",
       "official_url": "https://indico.fysik.su.se/event/9861/",
       "deadlines": [],
-      "notes": "The organizer describes a hands-on computational workshop followed by a conference. On-site and remote participation are mentioned, with confirmation subject to selection. No specific computational techniques, separate component dates, or application cutoff are yet listed.",
-      "last_checked": "2026-11-28",
-      "verification_note": "Official Nordita Indico page confirms the overall dates, Stockholm venue and programme scope. The registration cutoff is explicitly TBD; registration availability, individual workshop and conference dates, and funding details are not confirmed.",
+      "notes": "The computational school runs 27 September–1 October; the conference runs 4–8 October. Applicants may express interest in either week or both. Registration is not yet open; on-site or remote participation will be confirmed by the organizers after the registration deadline. Early-career financial and accommodation support is planned subject to available funding.",
+      "last_checked": "2026-12-17",
+      "verification_note": "Official updated overview checked 17 December 2026 confirms the separately dated components, scientific topics, venue and forthcoming registration. Application deadlines, fees and detailed support terms remain unannounced.",
       "published": true,
-      "related_event_ids": []
+      "related_event_ids": [
+        "nordita-long-range-quantum-simulation-school-2027",
+        "nordita-long-range-quantum-simulation-conference-2027"
+      ]
+    },
+    {
+      "id": "nordita-long-range-quantum-simulation-school-2027",
+      "title": "Quantum Simulation for Long-Range Interacting Matter: Computational School",
+      "start_date": "2027-09-27",
+      "end_date": "2027-10-01",
+      "location": {
+        "city": "Stockholm",
+        "country": "Sweden",
+        "region": "Europe",
+        "venue": "Nordita, Albano Building 3"
+      },
+      "formats": [
+        "School"
+      ],
+      "topics": [
+        "Tensor networks",
+        "Entanglement",
+        "Numerical methods",
+        "Quantum matter",
+        "Dynamics & open systems"
+      ],
+      "summary": "Hands-on school covering tensor networks, open-system master equations, continuum variational approaches and machine learning for interacting quantum systems.",
+      "official_url": "https://indico.fysik.su.se/event/9861/overview",
+      "deadlines": [],
+      "notes": "Primarily for PhD students and early-career postdocs. Listed lecturers are Jens Bardarson, Jonas Larson and Paolo Molignini; further lecturers are forthcoming. The school concludes with an early-career mini-symposium. Registration is not yet open; participation in either week or both is envisaged.",
+      "last_checked": "2026-12-17",
+      "verification_note": "Official updated programme overview confirms dates, location, lecture themes and audience. No separate deadline, fee or detailed timetable announced.",
+      "published": true,
+      "related_event_ids": [
+        "nordita-long-range-quantum-simulation-2027"
+      ]
+    },
+    {
+      "id": "nordita-long-range-quantum-simulation-conference-2027",
+      "title": "Quantum Simulation for Long-Range Interacting Matter: International Conference",
+      "start_date": "2027-10-04",
+      "end_date": "2027-10-08",
+      "location": {
+        "city": "Stockholm",
+        "country": "Sweden",
+        "region": "Europe",
+        "venue": "Nordita, Albano Building 3"
+      },
+      "formats": [
+        "Conference"
+      ],
+      "topics": [
+        "Quantum matter",
+        "Dynamics & open systems",
+        "Quantum information"
+      ],
+      "summary": "Conference on theoretical and experimental developments in quantum simulation with long-range interactions, including dipolar matter, cavity-mediated interactions and nonequilibrium phenomena.",
+      "official_url": "https://indico.fysik.su.se/event/9861/overview",
+      "deadlines": [],
+      "notes": "Invited and contributed talks, poster session and scientific discussions are planned. Registration is not yet open; attendance in either week or both is envisaged.",
+      "last_checked": "2026-12-17",
+      "verification_note": "Official updated programme overview confirms dates, venue, conference scope and preliminary speaker list. Separate application, contribution and funding deadlines remain unannounced.",
+      "published": true,
+      "related_event_ids": [
+        "nordita-long-range-quantum-simulation-2027"
+      ]
     },
     {
       "id": "ictp-complexity-2027",
