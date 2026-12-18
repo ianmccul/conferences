@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1311,6 +1311,36 @@
       "notes": "Organized by Berthold Jaeck, Shiming Lei, Junwei Liu and Jia-Xin Yin. Detailed programme and participation arrangements have not been confirmed.",
       "last_checked": "2026-11-14",
       "verification_note": "HKUST IAS official event page confirms 25–28 January 2027, the Lo Ka Chung Building venue, scientific scope and organizing committee. The separate programme website was inaccessible on this check; invited-speaker programme, registration and submission deadlines are unverified.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "padova-classical-simulation-2027",
+      "title": "Advances in Classical Simulation of Many-Body Systems Dynamics and Quantum Computing",
+      "start_date": "2027-02-01",
+      "end_date": "2027-02-03",
+      "location": {
+        "city": "Padova",
+        "country": "Italy",
+        "region": "Europe",
+        "venue": "University of Padova"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Tensor networks",
+        "Quantum matter",
+        "Dynamics & open systems",
+        "Numerical methods",
+        "Quantum information"
+      ],
+      "summary": "Workshop comparing classical algorithms for quantum many-body dynamics and quantum-computing benchmarks, including tensor networks, neural quantum states, Pauli propagation and Clifford-augmented approaches.",
+      "official_url": "https://qcsc.dfa.unipd.it/upcoming-workshop-in-padova-advances-in-classical-simulation-of-many-body-systems-dynamics-and-quantum-computing/",
+      "deadlines": [],
+      "notes": "Local organizers are Flavio Baccari and Simone Montangero. Invited overview talks and contributed talks are planned. The announcement advertises registration and abstract submission, but the form, deadlines, fees and precise room have not been verified.",
+      "last_checked": "2026-12-18",
+      "verification_note": "University of Padova Quantum Computing and Simulation Center announcement dated 25 November 2026 confirms dates, university venue, organizers and scientific scope in freshly indexed official text; the homepage corroborates the announcement. Direct retrieval of the event page failed, so registration details remain unverified.",
       "published": true,
       "related_event_ids": []
     },
