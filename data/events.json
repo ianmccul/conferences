@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1338,9 +1338,37 @@
       "summary": "Workshop comparing classical algorithms for quantum many-body dynamics and quantum-computing benchmarks, including tensor networks, neural quantum states, Pauli propagation and Clifford-augmented approaches.",
       "official_url": "https://qcsc.dfa.unipd.it/upcoming-workshop-in-padova-advances-in-classical-simulation-of-many-body-systems-dynamics-and-quantum-computing/",
       "deadlines": [],
-      "notes": "Local organizers are Flavio Baccari and Simone Montangero. Invited overview talks and contributed talks are planned. The announcement advertises registration and abstract submission, but the form, deadlines, fees and precise room have not been verified.",
-      "last_checked": "2026-12-18",
-      "verification_note": "University of Padova Quantum Computing and Simulation Center announcement dated 25 November 2026 confirms dates, university venue, organizers and scientific scope in freshly indexed official text; the homepage corroborates the announcement. Direct retrieval of the event page failed, so registration details remain unverified.",
+      "notes": "Local organizers are Flavio Baccari and Simone Montangero. Invited overview talks and contributed talks are planned. The organizer links to an expression-of-interest form for participation, with optional talk title and abstract and choice of attendance dates: https://docs.google.com/forms/d/e/1FAIpQLSc7ptY2GGxikpGx0FkZCurhTDuDOTn6qknQdyQRbRxqbWbe_Q/viewform. No fees or submission deadlines are stated.",
+      "last_checked": "2026-12-19",
+      "verification_note": "University of Padova Quantum Computing and Simulation Center announcement dated 25 November 2026 and its linked institutional expression-of-interest form directly retrieved on 19 December 2026. Dates, university venue, organizers, scope and contribution procedure confirmed. Form submission, precise room, fees and deadlines remain unverified.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "princeton-ultra-gapless-2027",
+      "title": "Ultra-Gapless Quantum Matter",
+      "start_date": "2027-02-03",
+      "end_date": "2027-02-05",
+      "location": {
+        "city": "Princeton",
+        "country": "United States",
+        "region": "North America",
+        "venue": "Princeton Center for Theoretical Science (PCTS), Jadwin Hall, Room 407, Princeton University"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Tensor networks",
+        "Quantum matter",
+        "Numerical methods"
+      ],
+      "summary": "Workshop on gapless quantum phases, non-Fermi liquids, quantum criticality, symmetry and anomalies, topology, and computational approaches including tensor networks, quantum Monte Carlo and machine learning.",
+      "official_url": "https://pcts.princeton.edu/events/2027/ultra-gapless-quantum-matter-0",
+      "deadlines": [],
+      "notes": "Organized by Duncan Haldane, Biao Lian, Takamori Park, Shinsei Ryu, Pok Man Tam and Xiaochuan Wu. The Institute for Advanced Study listing confirms free, required in-person registration for faculty, researchers and graduate students at accredited institutions. Registration is advertised as open. The PCTS event page also links to a live stream.",
+      "last_checked": "2026-12-19",
+      "verification_note": "PCTS and IAS event pages directly checked 19 December 2026: dates, venue, scope, in-person eligibility and registration terms confirmed. The linked registration form could not be retrieved; no registration deadline or detailed timetable was found. Live stream landing page resolves, but access conditions and session coverage are unverified.",
       "published": true,
       "related_event_ids": []
     },
@@ -2454,6 +2482,51 @@
       "notes": "Mini-lectures include theory of tensor networks for quantum dynamics and equilibrium.",
       "last_checked": "2026-10-29",
       "verification_note": "Dates, venue and mini-lecture topics confirmed on the organizer site; registration and abstract deadlines were not listed.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "qumimos-2027",
+      "title": "Workshop on Quantum Metrology in Many-body and Open Systems (QuMIMOS 2027)",
+      "start_date": "2027-04-12",
+      "end_date": "2027-04-16",
+      "location": {
+        "city": "Bellaterra (Cerdanyola del Vallès)",
+        "country": "Spain",
+        "region": "Europe",
+        "venue": "Sala Josep Vendrell, Facultat de Ciències, Universitat Autònoma de Barcelona"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Quantum information",
+        "Quantum matter",
+        "Dynamics & open systems"
+      ],
+      "summary": "Fourth edition of a workshop on metrology using interacting and dissipative quantum systems, including critical sensing, continuous monitoring, quantum thermometry, Hamiltonian learning and driven open-system dynamics.",
+      "official_url": "https://qumimos2027.github.io/index.html",
+      "deadlines": [
+        {
+          "kind": "Abstract",
+          "date": "2027-01-21",
+          "time": null,
+          "timezone": null,
+          "note": "For contributed talks and posters; contribution notifications scheduled for 7 February 2027.",
+          "source_url": "https://qumimos2027.github.io/index.html"
+        },
+        {
+          "kind": "Registration",
+          "date": "2027-03-15",
+          "time": null,
+          "timezone": null,
+          "note": "Registration and abstract submission opened 1 December 2026.",
+          "source_url": "https://qumimos2027.github.io/index.html"
+        }
+      ],
+      "notes": "Registration fee €200; fee waivers or financial support may be discussed with the organizers. Opening-day tutorials cover quantum metrology, including many-body metrology and continuous monitoring. Registration: https://qumimos2027.github.io/registration.html. Abstract submission: https://qumimos2027.github.io/contributions.html.",
+      "last_checked": "2026-12-19",
+      "verification_note": "Organizer overview, venue page and linked registration and abstract forms directly checked 19 December 2026; dates, room, topics, deadlines and fee confirmed. No deadline times or separate financial-support cutoff published. Detailed timetable and remote participation arrangements remain unverified; forms were not submitted.",
       "published": true,
       "related_event_ids": []
     },
