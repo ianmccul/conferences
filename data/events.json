@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -2893,17 +2893,41 @@
       "official_url": "https://www.oist.jp/conference/qunew-2027",
       "deadlines": [
         {
-          "kind": "Submission",
-          "date": "2026-12-12",
+          "kind": "Oral submission",
+          "date": "2026-12-31",
           "time": null,
           "timezone": null,
-          "note": "Applications for contributed talks/posters; organizer specifies Anywhere on Earth (AoE) but no explicit cutoff clock time.",
+          "note": "Organizer specifies AoE but no explicit cutoff clock time.",
+          "source_url": "https://www.oist.jp/conference/qunew-2027"
+        },
+        {
+          "kind": "Poster submission",
+          "date": "2027-03-15",
+          "time": null,
+          "timezone": null,
+          "note": "Organizer specifies AoE but no explicit cutoff clock time.",
+          "source_url": "https://www.oist.jp/conference/qunew-2027"
+        },
+        {
+          "kind": "Early-bird registration",
+          "date": "2027-04-14",
+          "time": null,
+          "timezone": null,
+          "note": "Early registration fee JPY 75,000.",
+          "source_url": "https://www.oist.jp/conference/qunew-2027"
+        },
+        {
+          "kind": "Registration",
+          "date": "2027-05-12",
+          "time": null,
+          "timezone": null,
+          "note": "Standard registration fee to be announced.",
           "source_url": "https://www.oist.jp/conference/qunew-2027"
         }
       ],
-      "notes": "Submission opened 12 October 2026; acceptance notices are scheduled for 31 January 2027, and general registration is scheduled to open 1 February 2027. The published registration fee is JPY 75,000. A tentative timetable and invited-speaker list are available on the official site.",
-      "last_checked": "2026-12-12",
-      "verification_note": "Official OIST event page and workshop calendar checked 12 December 2026. Dates, campus venue, thematic scope, JPY 75,000 fee, tentative timetable and 12 December AoE submission date confirmed. No exact cutoff clock time is given; general registration is scheduled to open 1 February 2027. Application submission not tested.",
+      "notes": "Submission opened 12 October 2026; acceptance notices are scheduled for 31 January 2027 and registration is scheduled to open 1 February 2027. Early registration fee is JPY 75,000; standard fee is not yet announced. A tentative timetable and invited-speaker list are available.",
+      "last_checked": "2026-12-20",
+      "verification_note": "Official OIST event page checked 20 December 2026: oral submission deadline changed from 12 to 31 December 2026, with separate poster, early-bird and final registration deadlines now listed. AoE is stated for oral and poster submissions without a cutoff clock time. Campus location and event dates confirmed; specific rooms were recorded in an earlier check. Submission and registration transactions not tested.",
       "published": true,
       "related_event_ids": []
     },
@@ -3611,6 +3635,35 @@
       ]
     },
     {
+      "id": "sqai-ncts-joint-2027",
+      "title": "SQAI-NCTS Joint Workshop 2027: Advancing Quantum and Quantum-Inspired Methods for Many-Body Systems",
+      "start_date": "2027-08-31",
+      "end_date": "2027-09-03",
+      "location": {
+        "city": "Taipei",
+        "country": "Taiwan",
+        "region": "Asia",
+        "venue": "CECAM-TW (host node; exact meeting venue to be confirmed)"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Tensor networks",
+        "Numerical methods",
+        "Quantum information",
+        "Quantum matter"
+      ],
+      "summary": "Joint workshop on quantum computing, machine learning and quantum-inspired numerical methods for many-body problems, including quantized tensor trains (QTT) and their applications to quantum correlation functions and other high-dimensional problems.",
+      "official_url": "https://www.cecam.org/workshop-details/sqai-ncts-joint-workshop-2027-advancing-quantum-and-quantum-inspired-methods-for-many-body-systems-1625",
+      "deadlines": [],
+      "notes": "Organized by Chia-Min Chung, Yi-Ping Huang, Ying-Jer Kao and Jer-Lai Kuo. Distinct from the July SQAI academic conference. Registration, fees and detailed programme are not yet verified.",
+      "last_checked": "2026-12-20",
+      "verification_note": "Dates, title and host node confirmed in the indexed official CECAM flagship workshop calendar (https://www.cecam.org/program?location=all&month=all&page=3&type=flagship_workshop); scope and organizers confirmed in indexed official event-page content. CECAM-TW is based at Academia Sinica in Taipei (https://www.cecam.org/cecam-tw); exact meeting site is not stated. Direct retrieval of event details failed; participation arrangements are unverified.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
       "id": "pks-quantum-matter-computers-school-2027",
       "title": "From Quantum Matter to Quantum Computers",
       "start_date": "2027-09-06",
@@ -3670,6 +3723,34 @@
       "notes": "Registration fee is EUR 350. The application form asks participants to attend the full meeting; accommodation booking is scheduled for 5 July–1 September. Invited talks are planned for mornings, with afternoons for discussions, collaborations and posters.",
       "last_checked": "2026-11-26",
       "verification_note": "Dedicated organizer page and linked application form confirm dates, venue, scientific topics, participation format and application deadline. No separate poster or funding deadline was verified.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "aussois-frustrated-quantum-magnets-2027",
+      "title": "School on Frustrated Quantum Magnets 2027: Quantum magnetism: from low-dimensional systems to frustrated magnetism, experiments and theoretical concepts",
+      "start_date": "2027-09-12",
+      "end_date": "2027-09-24",
+      "location": {
+        "city": "Aussois",
+        "country": "France",
+        "region": "Europe",
+        "venue": "Centre Paul Langevin (CAES du CNRS)"
+      },
+      "formats": [
+        "School"
+      ],
+      "topics": [
+        "Tensor networks",
+        "Quantum matter",
+        "Numerical methods"
+      ],
+      "summary": "School on frustrated quantum magnetism, spin liquids and unconventional magnetic orders, combining theoretical and numerical methods with experimental probes. Lectures include a tensor-network course by Frank Pollmann, functional renormalization group, frustrated lattice models and neutron scattering.",
+      "official_url": "https://fqm-school2027.grenoble.cnrs.fr/",
+      "deadlines": [],
+      "notes": "Applications are scheduled to open in early 2027; no cutoff or fee amount is announced. Registration fees will include accommodation and meals. Arrival is on 12 September; teaching begins 13 September. Lectures, tutorials and poster sessions are planned. Lecturer list: https://fqm-school2027.grenoble.cnrs.fr/index.php/invited-speakers/.",
+      "last_checked": "2026-12-20",
+      "verification_note": "Indexed official CNRS school homepage, programme, venue, registration and lecturer pages checked 20 December 2026; dates, venue, scientific scope and planned application opening confirmed. Direct retrieval of homepage failed; detailed tutorial lecturers and application deadline remain unannounced.",
       "published": true,
       "related_event_ids": []
     },
