@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -2757,17 +2757,33 @@
       "official_url": "https://indico.ectstar.eu/event/295/",
       "deadlines": [
         {
+          "kind": "Early-bird registration",
+          "date": "2027-03-14",
+          "time": null,
+          "timezone": null,
+          "note": "Early fee EUR 205.",
+          "source_url": "https://indico.ectstar.eu/event/295/overview"
+        },
+        {
           "kind": "Registration",
           "date": "2027-04-09",
           "time": null,
           "timezone": null,
-          "note": "Registration opens 4 January 2027.",
+          "note": "Indico registration form opens 4 January 2027 and closes 9 April; overview advertises 12 April as the standard registration deadline. The earlier form cutoff should be observed unless clarified.",
           "source_url": "https://indico.ectstar.eu/event/295/registrations/176/"
+        },
+        {
+          "kind": "Abstract",
+          "date": "2027-04-12",
+          "time": "11:48",
+          "timezone": "Europe/Rome",
+          "note": "Indico call opens 11 January 2027 at 11:47 local time.",
+          "source_url": "https://indico.ectstar.eu/event/295/abstracts/"
         }
       ],
-      "notes": "Invites contributed presentations alongside in-depth thematic modules and discussion. Registration is scheduled for 4 January to 9 April 2027. Separate abstract and funding deadlines have not been verified.",
-      "last_checked": "2026-11-25",
-      "verification_note": "Direct organizer overview and registration form confirm dates, venue, scope and the registration period. No closing hour or separate abstract or funding deadline is specified on these pages.",
+      "notes": "Lecturers: Davide Rossini (tensor networks), Jens Paaske (driven dissipative systems) and Lauriane Chomaz (ultracold-atom simulation). Invites contributed presentations. Registration opens 4 January; Indico form closes 9 April, while the overview advertises 12 April. Early fee EUR 205; standard fee EUR 250. Complete the separate University of Trento payment registration after Indico registration (https://indico.ectstar.eu/event/295/page/643-payment-informations). Potential travel support for participants travelling from the US is advertised; funding deadline not verified.",
+      "last_checked": "2026-12-22",
+      "verification_note": "Official overview, abstract call, registration and payment pages checked 22 December. The overview gives a 12 April standard registration deadline, conflicting with the 9 April closure on the Indico form; the earlier operational cutoff is retained pending clarification. Neither registration nor abstract submission is open yet. No registration cutoff hour is specified. Abstract cutoff is explicitly 11:48 Europe/Rome.",
       "published": true,
       "related_event_ids": []
     },
@@ -3705,6 +3721,43 @@
       "notes": "Listed as a school for master's students in the official 2027 institute calendar. The linked detail page currently describes the 2026 school, not this edition.",
       "last_checked": "2026-11-01",
       "verification_note": "2027 title, dates, school type and scientific coordinators confirmed on the MPI-PKS calendar on 1 November 2026. A dedicated 2027 programme, participation terms and deadlines have not been verified; details from 2026 are not carried forward.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "trento-diquac-2027",
+      "title": "Dissipative Quantum Chaos 2027 (DiQuaC 2027)",
+      "start_date": "2027-09-07",
+      "end_date": "2027-09-09",
+      "location": {
+        "city": "Trento",
+        "country": "Italy",
+        "region": "Europe",
+        "venue": "Aula Kessler, Department of Sociology and Social Research, University of Trento"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Dynamics & open systems",
+        "Quantum matter",
+        "Quantum information"
+      ],
+      "summary": "Workshop on chaos and information dynamics in open quantum systems, connecting quantum many-body physics, non-Hermitian random matrix theory, quantum optics, mathematical physics and high-energy theory.",
+      "official_url": "https://sites.google.com/unitn.it/diquac2027",
+      "deadlines": [
+        {
+          "kind": "Abstract",
+          "date": "2027-03-15",
+          "time": null,
+          "timezone": null,
+          "note": "Contributed talks and posters; submissions open 15 January 2027.",
+          "source_url": "https://sites.google.com/unitn.it/diquac2027/registration"
+        }
+      ],
+      "notes": "Keynotes: Aashish Clerk, Lea F. Santos and Tomaž Prosen. Registration will open after the abstract deadline; exact dates not yet published. Fee EUR 280, including coffee breaks, lunches and conference dinner.",
+      "last_checked": "2026-12-22",
+      "verification_note": "Official organizer overview and registration pages checked 22 December: dates, venue, abstract window and fee confirmed. Organizer specifies 15 March, superseding the 14 March date in the Quantiki metadata. No cutoff hour or registration deadline specified; forms not open yet.",
       "published": true,
       "related_event_ids": []
     },
