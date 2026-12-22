@@ -2600,10 +2600,10 @@
       "deadlines": [
         {
           "kind": "Abstract",
-          "date": "2026-12-22",
+          "date": "2027-01-08",
           "time": "23:59",
           "timezone": "America/Los_Angeles",
-          "note": "Two-page PDF abstract; organizer specifies Pacific Standard Time (UTC−8).",
+          "note": "Extended. Two-page PDF abstract; 23:59 PST (UTC−8) corresponds to 15:59 on 9 January in Taiwan.",
           "source_url": "https://www.iwcn2027.com/submission"
         },
         {
@@ -2631,9 +2631,9 @@
           "source_url": "https://www.iwcn2027.com/submission"
         }
       ],
-      "notes": "The separately listed International Wigner Workshop is scheduled for 19 April. General online registration is not yet open. Accepted papers may be presented on site or live remotely; prerecorded talks are not accepted.",
-      "last_checked": "2026-12-08",
-      "verification_note": "Organizer homepage and submission page now explicitly specify 22 December at 23:59 PST (UTC−8), rather than Taipei time. Dates, venue, final-paper and presenting-author deadlines are unchanged; registration page still states the system is not open. Early registration date remains 26 February; its previously recorded cutoff time was not reverified.",
+      "notes": "The separately listed International Wigner Workshop is scheduled for 19 April. Online registration and fees are linked from the organizer’s registration page. Accepted papers may be presented on site or live remotely; prerecorded talks are not accepted.",
+      "last_checked": "2026-12-22",
+      "verification_note": "The organizer’s submission page confirms the extended cutoff of 8 January 2027 at 23:59 PST (UTC−8), and the final-paper and presenting-author deadlines remain 22 March. The registration page now links its payment form; authenticated access was not tested. The early registration cutoff time was not reverified.",
       "published": true,
       "related_event_ids": [
         "iww-2027"
