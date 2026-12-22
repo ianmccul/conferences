@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1512,7 +1512,7 @@
       "deadlines": [
         {
           "kind": "Registration",
-          "date": "2026-12-20",
+          "date": "2026-12-22",
           "time": null,
           "timezone": null,
           "note": "Revised shared NQS2027 registration deadline; YITP account required.",
@@ -1520,16 +1520,16 @@
         },
         {
           "kind": "Abstract",
-          "date": "2026-12-20",
+          "date": "2026-12-22",
           "time": "23:59",
           "timezone": "Asia/Tokyo",
           "note": "Shared NQS2027 call for abstracts reopened 1 December 2026.",
           "source_url": "https://indico.yukawa.kyoto-u.ac.jp/event/104/abstracts/"
         }
       ],
-      "notes": "The full programme runs from 8 February to 12 March, with a school on 8–13 February and a conference on 1–5 March. The shared registration form is reported available by YITP, with a 20 December deadline. The shared abstract call reopened on 1 December and closes on 20 December at 23:59 JST. A YITP Indico account is required for registration; account approval takes approximately one business day.",
-      "last_checked": "2026-12-02",
-      "verification_note": "Official programme, registration and abstract pages checked 2 December. Both registration and the abstract call are explicitly open; the earlier contradictory registration notice has been removed. Registration requires login, so authenticated form access and submission were not tested.",
+      "notes": "The full programme runs from 8 February to 12 March, with a school on 8–13 February and a conference on 1–5 March. The shared registration form is reported available by YITP, with a 22 December deadline. The shared abstract call reopened on 1 December and closes on 22 December at 23:59 JST. A YITP Indico account is required for registration; account approval takes approximately one business day.",
+      "last_checked": "2026-12-21",
+      "verification_note": "Official shared registration and abstract pages checked 21 December: both explicitly open and extended to 22 December 2026; abstract cutoff 23:59 JST, no registration cutoff time stated. Registration requires login; authenticated access and submissions were not tested.",
       "published": true,
       "related_event_ids": [
         "yitp-novel-school-2027",
@@ -1559,16 +1559,16 @@
       "deadlines": [
         {
           "kind": "Registration",
-          "date": "2026-12-20",
+          "date": "2026-12-22",
           "time": null,
           "timezone": null,
           "note": "Revised shared NQS2027 registration deadline; YITP account required.",
           "source_url": "https://indico.yukawa.kyoto-u.ac.jp/event/104/registrations/76/"
         }
       ],
-      "notes": "School week of the longer NQS2027 programme. The shared registration form is reported available by YITP, with a 20 December deadline. The shared abstract call reopened on 1 December and closes on 20 December at 23:59 JST. A YITP Indico account is required for registration; account approval takes approximately one business day.",
-      "last_checked": "2026-12-02",
-      "verification_note": "Official programme, registration and abstract pages checked 2 December. Both registration and the abstract call are explicitly open; the earlier contradictory registration notice has been removed. Registration requires login, so authenticated form access and submission were not tested.",
+      "notes": "School week of the longer NQS2027 programme. The shared registration form is reported available by YITP, with a 22 December deadline. The shared abstract call reopened on 1 December and closes on 22 December at 23:59 JST. A YITP Indico account is required for registration; account approval takes approximately one business day.",
+      "last_checked": "2026-12-21",
+      "verification_note": "Official shared registration and abstract pages checked 21 December: both explicitly open and extended to 22 December 2026; abstract cutoff 23:59 JST, no registration cutoff time stated. Registration requires login; authenticated access and submissions were not tested.",
       "published": true,
       "related_event_ids": [
         "yitp-novel-2027"
@@ -2004,7 +2004,7 @@
       "deadlines": [
         {
           "kind": "Registration",
-          "date": "2026-12-20",
+          "date": "2026-12-22",
           "time": null,
           "timezone": null,
           "note": "Revised shared NQS2027 registration deadline; YITP account required.",
@@ -2012,16 +2012,16 @@
         },
         {
           "kind": "Abstract",
-          "date": "2026-12-20",
+          "date": "2026-12-22",
           "time": "23:59",
           "timezone": "Asia/Tokyo",
           "note": "Shared NQS2027 call for abstracts reopened 1 December 2026.",
           "source_url": "https://indico.yukawa.kyoto-u.ac.jp/event/104/abstracts/"
         }
       ],
-      "notes": "Conference week of the longer NQS2027 programme. The shared registration form is reported available by YITP, with a 20 December deadline. The shared abstract call reopened on 1 December and closes on 20 December at 23:59 JST. A YITP Indico account is required for registration; account approval takes approximately one business day.",
-      "last_checked": "2026-12-02",
-      "verification_note": "Official programme, registration and abstract pages checked 2 December. Both registration and the abstract call are explicitly open; the earlier contradictory registration notice has been removed. Registration requires login, so authenticated form access and submission were not tested.",
+      "notes": "Conference week of the longer NQS2027 programme. The shared registration form is reported available by YITP, with a 22 December deadline. The shared abstract call reopened on 1 December and closes on 22 December at 23:59 JST. A YITP Indico account is required for registration; account approval takes approximately one business day.",
+      "last_checked": "2026-12-21",
+      "verification_note": "Official shared registration and abstract pages checked 21 December: both explicitly open and extended to 22 December 2026; abstract cutoff 23:59 JST, no registration cutoff time stated. Registration requires login; authenticated access and submissions were not tested.",
       "published": true,
       "related_event_ids": [
         "yitp-novel-2027"
@@ -2600,10 +2600,10 @@
       "deadlines": [
         {
           "kind": "Abstract",
-          "date": "2026-12-22",
+          "date": "2027-01-08",
           "time": "23:59",
           "timezone": "America/Los_Angeles",
-          "note": "Two-page PDF abstract; organizer specifies Pacific Standard Time (UTC−8).",
+          "note": "Extended. Two-page PDF abstract; 23:59 PST (UTC−8) corresponds to 15:59 on 9 January in Taiwan.",
           "source_url": "https://www.iwcn2027.com/submission"
         },
         {
@@ -2631,9 +2631,9 @@
           "source_url": "https://www.iwcn2027.com/submission"
         }
       ],
-      "notes": "The separately listed International Wigner Workshop is scheduled for 19 April. General online registration is not yet open. Accepted papers may be presented on site or live remotely; prerecorded talks are not accepted.",
-      "last_checked": "2026-12-08",
-      "verification_note": "Organizer homepage and submission page now explicitly specify 22 December at 23:59 PST (UTC−8), rather than Taipei time. Dates, venue, final-paper and presenting-author deadlines are unchanged; registration page still states the system is not open. Early registration date remains 26 February; its previously recorded cutoff time was not reverified.",
+      "notes": "The separately listed International Wigner Workshop is scheduled for 19 April. Online registration and fees are linked from the organizer’s registration page. Accepted papers may be presented on site or live remotely; prerecorded talks are not accepted.",
+      "last_checked": "2026-12-22",
+      "verification_note": "The organizer’s submission page confirms the extended cutoff of 8 January 2027 at 23:59 PST (UTC−8), and the final-paper and presenting-author deadlines remain 22 March. The registration page now links its payment form; authenticated access was not tested. The early registration cutoff time was not reverified.",
       "published": true,
       "related_event_ids": [
         "iww-2027"
@@ -2757,17 +2757,33 @@
       "official_url": "https://indico.ectstar.eu/event/295/",
       "deadlines": [
         {
+          "kind": "Early-bird registration",
+          "date": "2027-03-14",
+          "time": null,
+          "timezone": null,
+          "note": "Early fee EUR 205.",
+          "source_url": "https://indico.ectstar.eu/event/295/overview"
+        },
+        {
           "kind": "Registration",
           "date": "2027-04-09",
           "time": null,
           "timezone": null,
-          "note": "Registration opens 4 January 2027.",
+          "note": "Indico registration form opens 4 January 2027 and closes 9 April; overview advertises 12 April as the standard registration deadline. The earlier form cutoff should be observed unless clarified.",
           "source_url": "https://indico.ectstar.eu/event/295/registrations/176/"
+        },
+        {
+          "kind": "Abstract",
+          "date": "2027-04-12",
+          "time": "11:48",
+          "timezone": "Europe/Rome",
+          "note": "Indico call opens 11 January 2027 at 11:47 local time.",
+          "source_url": "https://indico.ectstar.eu/event/295/abstracts/"
         }
       ],
-      "notes": "Invites contributed presentations alongside in-depth thematic modules and discussion. Registration is scheduled for 4 January to 9 April 2027. Separate abstract and funding deadlines have not been verified.",
-      "last_checked": "2026-11-25",
-      "verification_note": "Direct organizer overview and registration form confirm dates, venue, scope and the registration period. No closing hour or separate abstract or funding deadline is specified on these pages.",
+      "notes": "Lecturers: Davide Rossini (tensor networks), Jens Paaske (driven dissipative systems) and Lauriane Chomaz (ultracold-atom simulation). Invites contributed presentations. Registration opens 4 January; Indico form closes 9 April, while the overview advertises 12 April. Early fee EUR 205; standard fee EUR 250. Complete the separate University of Trento payment registration after Indico registration (https://indico.ectstar.eu/event/295/page/643-payment-informations). Potential travel support for participants travelling from the US is advertised; funding deadline not verified.",
+      "last_checked": "2026-12-22",
+      "verification_note": "Official overview, abstract call, registration and payment pages checked 22 December. The overview gives a 12 April standard registration deadline, conflicting with the 9 April closure on the Indico form; the earlier operational cutoff is retained pending clarification. Neither registration nor abstract submission is open yet. No registration cutoff hour is specified. Abstract cutoff is explicitly 11:48 Europe/Rome.",
       "published": true,
       "related_event_ids": []
     },
@@ -2786,15 +2802,33 @@
         "School"
       ],
       "topics": [
+        "Tensor networks",
         "Quantum matter",
         "Numerical methods"
       ],
-      "summary": "School on computational approaches to strongly correlated systems, organized by Juan Carrasquilla and Miles Stoudenmire with Marcello Dalmonte as local organizer.",
+      "summary": "School for PhD students and early-career postdocs combining lectures, tutorials and research seminars on tensor network states, neural quantum states, dynamical mean-field theory and advanced quantum Monte Carlo methods.",
       "official_url": "https://indico.ictp.it/event/11424/",
-      "deadlines": [],
-      "notes": "Detailed scientific programme and participation arrangements are not yet listed on the event page.",
-      "last_checked": "2026-10-30",
-      "verification_note": "ICTP organizer listing confirms title, 3–14 May 2027 dates, venue and organizers. The event listing does not supply a dated application deadline; the ICTP calendar labels applications closed without a cutoff date. Detailed lecture topics were not verified.",
+      "deadlines": [
+        {
+          "kind": "Application (financial and/or visa support)",
+          "date": "2027-02-03",
+          "time": null,
+          "timezone": null,
+          "note": "For applicants requesting financial or visa support.",
+          "source_url": "https://indico.ictp.it/event/11424/"
+        },
+        {
+          "kind": "Application (other applicants)",
+          "date": "2027-02-28",
+          "time": null,
+          "timezone": null,
+          "note": "For applicants not requesting financial or visa support.",
+          "source_url": "https://indico.ictp.it/event/11424/"
+        }
+      ],
+      "notes": "No registration fee. Limited grants for selected participants, with priority for applicants from developing countries. Applicants are encouraged to submit a poster abstract. Lecturers include Mari Carmen Bañuls, Frank Pollmann, Miles Stoudenmire, Juan Carrasquilla, Alexander Wietek, and researchers working on other many-body methods.",
+      "last_checked": "2026-12-21",
+      "verification_note": "Official ICTP event page now provides scientific topics, lecturer list, fees, grant information and both application cutoffs. It links an application portal, but that portal could not be retrieved; the separate ICTP scientific calendar still labels applications closed. Current application availability is therefore unconfirmed. No separate poster deadline or deadline time is specified.",
       "published": true,
       "related_event_ids": []
     },
@@ -3687,6 +3721,43 @@
       "notes": "Listed as a school for master's students in the official 2027 institute calendar. The linked detail page currently describes the 2026 school, not this edition.",
       "last_checked": "2026-11-01",
       "verification_note": "2027 title, dates, school type and scientific coordinators confirmed on the MPI-PKS calendar on 1 November 2026. A dedicated 2027 programme, participation terms and deadlines have not been verified; details from 2026 are not carried forward.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "trento-diquac-2027",
+      "title": "Dissipative Quantum Chaos 2027 (DiQuaC 2027)",
+      "start_date": "2027-09-07",
+      "end_date": "2027-09-09",
+      "location": {
+        "city": "Trento",
+        "country": "Italy",
+        "region": "Europe",
+        "venue": "Aula Kessler, Department of Sociology and Social Research, University of Trento"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Dynamics & open systems",
+        "Quantum matter",
+        "Quantum information"
+      ],
+      "summary": "Workshop on chaos and information dynamics in open quantum systems, connecting quantum many-body physics, non-Hermitian random matrix theory, quantum optics, mathematical physics and high-energy theory.",
+      "official_url": "https://sites.google.com/unitn.it/diquac2027",
+      "deadlines": [
+        {
+          "kind": "Abstract",
+          "date": "2027-03-15",
+          "time": null,
+          "timezone": null,
+          "note": "Contributed talks and posters; submissions open 15 January 2027.",
+          "source_url": "https://sites.google.com/unitn.it/diquac2027/registration"
+        }
+      ],
+      "notes": "Keynotes: Aashish Clerk, Lea F. Santos and Tomaž Prosen. Registration will open after the abstract deadline; exact dates not yet published. Fee EUR 280, including coffee breaks, lunches and conference dinner.",
+      "last_checked": "2026-12-22",
+      "verification_note": "Official organizer overview and registration pages checked 22 December: dates, venue, abstract window and fee confirmed. Organizer specifies 15 March, superseding the 14 March date in the Quantiki metadata. No cutoff hour or registration deadline specified; forms not open yet.",
       "published": true,
       "related_event_ids": []
     },
