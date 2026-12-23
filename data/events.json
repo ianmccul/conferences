@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -3942,6 +3942,43 @@
       "related_event_ids": [
         "nordita-long-range-quantum-simulation-2027"
       ]
+    },
+    {
+      "id": "ehu-bridging-quantum-math-2027",
+      "title": "Bridging Quantum Physics and Mathematics",
+      "start_date": "2027-09-29",
+      "end_date": "2027-10-01",
+      "location": {
+        "city": "San Sebastián",
+        "country": "Spain",
+        "region": "Europe",
+        "venue": "Palacio Miramar"
+      },
+      "formats": [
+        "Conference"
+      ],
+      "topics": [
+        "Quantum matter",
+        "Quantum information",
+        "Dynamics & open systems"
+      ],
+      "summary": "Conference on rigorous mathematical approaches to quantum many-body systems, including effective many-body dynamics, Bose and Fermi gases, quantum spin systems, quantum information and open quantum systems.",
+      "official_url": "https://www.uik.eus/en/activity/bridging-quantum-physics-mathematics",
+      "deadlines": [
+        {
+          "kind": "Registration",
+          "date": "2027-09-26",
+          "time": null,
+          "timezone": null,
+          "note": "Free registration.",
+          "source_url": "https://www.uik.eus/en/activity/bridging-quantum-physics-mathematics"
+        }
+      ],
+      "notes": "Jointly organized by BCAM and the University of the Basque Country (EHU Mathematics Department and EHU Quantum Center). In-person meeting in English; registration is free. Institutional announcement: https://www.ehuqc.eus/bridging-quantum-physics-and-mathematics/.",
+      "last_checked": "2026-12-23",
+      "verification_note": "Official EHU announcement dated 17 December 2026 and UIK conference page checked 23 December; dates, venue, scope, fee and registration deadline confirmed. Detailed programme and abstract arrangements are not yet published; registration availability and form submission were not verified.",
+      "published": true,
+      "related_event_ids": []
     },
     {
       "id": "nordita-long-range-quantum-simulation-conference-2027",
