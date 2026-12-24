@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -3330,6 +3330,33 @@
       "related_event_ids": []
     },
     {
+      "id": "cecam-many-scale-qmc-2027",
+      "title": "From Many-Body to Many-Scale Quantum Monte Carlo",
+      "start_date": "2027-07-12",
+      "end_date": "2027-07-16",
+      "location": {
+        "city": "Urbana-Champaign",
+        "country": "United States",
+        "region": "North America",
+        "venue": "University of Illinois Urbana-Champaign"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Quantum matter",
+        "Numerical methods"
+      ],
+      "summary": "CECAM flagship workshop on quantum Monte Carlo methods for correlated systems and their connections with neural wavefunctions, quantum computing and multiscale simulation.",
+      "official_url": "https://www.cecam.org/workshop-details/from-many-body-to-many-scale-quantum-monte-carlo-1633",
+      "deadlines": [],
+      "notes": "The scope includes electronic and nuclear structure, lattice systems and links to machine learning.",
+      "last_checked": "2026-12-24",
+      "verification_note": "The individual CECAM page confirms the venue, scope and organizers; dates are confirmed by the indexed official programme (https://www.cecam.org/program?location=all&month=all&page=3&type=flagship_workshop). Registration details and deadlines were not verified.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
       "id": "ectstar-tabletop-universes-2027",
       "title": "Tabletop universes: quantum simulation of false vacuum decay and confinement dynamics in condensed matter systems",
       "start_date": "2027-07-19",
@@ -3418,6 +3445,34 @@
       "notes": "Planned as a satellite meeting of the 2027 International Congress on Mathematical Physics.",
       "last_checked": "2026-10-29",
       "verification_note": "Dates, venue and scope verified on the organizer's university-hosted page and the IAMP forthcoming-meetings listing; participation deadlines were not announced.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "iml-tensor-identifiability-school-2027",
+      "title": "EWM-EMS Summer School: Identifiability in tensor decompositions: geometric criteria, statistical models, and computations",
+      "start_date": "2027-07-26",
+      "end_date": "2027-07-30",
+      "location": {
+        "city": "Djursholm",
+        "country": "Sweden",
+        "region": "Europe",
+        "venue": "Institut Mittag-Leffler"
+      },
+      "formats": [
+        "School"
+      ],
+      "topics": [
+        "Numerical methods",
+        "Quantum information",
+        "Entanglement"
+      ],
+      "summary": "Mathematical school on uniqueness and certification of tensor decompositions, algebraic geometry and numerical methods, with connections to multipartite entanglement and quantum-state tomography.",
+      "official_url": "https://www.mittag-leffler.se/activities/ewm-ems-summer-school-identifiability-in-tensor-decompositions-geometric-criteria-statistical-models-and-computations/",
+      "deadlines": [],
+      "notes": "Lecturers: Kaie Kubjas and Pierpaola Santarsiero. The EWM-EMS school initiative is intended for PhD students and postdoctoral researchers of all sexes; see https://www.europeanwomeninmaths.org/call-for-proposals-ewm-ems-summer-school-2027/ for the general school framework.",
+      "last_checked": "2026-12-24",
+      "verification_note": "Host event page confirms dates, scope and lecturers; the host address is in Djursholm. A participant list is published, but application availability, deadlines and event-specific eligibility details were not established.",
       "published": true,
       "related_event_ids": []
     },
