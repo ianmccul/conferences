@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1031,6 +1031,44 @@
       "notes": "Free participation. The organizer invites participants to share their experiences of using AI in research; prospective presenters can indicate interest in the registration form: https://symposia.kias.re.kr/cqmts2027/register. The announcement is primarily in Korean; lecture language is not specified.",
       "last_checked": "2026-12-15",
       "verification_note": "KIAS conference portal and indexed official school and registration pages confirm dates, venue, topics, fee and registration form. The direct overview returned no readable text; registration cutoff, lecture language, detailed timetable and form submission availability were not verified.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "apctp-lattice-qcd-2027",
+      "title": "Structures and dynamics – the next decade of lattice QCD discovery",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-23",
+      "location": {
+        "city": "Pohang",
+        "country": "South Korea",
+        "region": "Asia",
+        "venue": "Asia Pacific Center for Theoretical Physics (APCTP)"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Gauge theories",
+        "Tensor networks",
+        "Numerical methods",
+        "Dynamics & open systems"
+      ],
+      "summary": "Lattice QCD workshop on hadron structure, spectroscopy, spectral reconstruction, thermal and real-time dynamics, and computational methods including quantum computing and tensor networks.",
+      "official_url": "https://apctp.org/theme/d/html/activities/activities01_read.php?id=2697&page=1",
+      "deadlines": [
+        {
+          "kind": "Registration",
+          "date": "2026-12-21",
+          "time": null,
+          "timezone": null,
+          "note": "APCTP lists 21 December as its registration cutoff; indexed Indico still advertises an open application form. Late participation is not confirmed.",
+          "source_url": "https://apctp.org/theme/d/html/activities/activities01_read.php?id=2697&page=1"
+        }
+      ],
+      "notes": "Registration and expression of interest in presenting: https://indico.global/event/19972/. Organizers include Anthony Francis and C.-J. David Lin (NYCU).",
+      "last_checked": "2026-12-25",
+      "verification_note": "APCTP event page and official poster (https://apctp.org/data/upload/program/ws_poster_0002697) confirm 17–23 January 2027, venue and scientific topics. Indico metadata agrees on dates, but older indexed descriptive text gives 11–22 January and refers to two weeks; the institutional listing and poster take precedence. Direct Indico retrieval and registration-form verification failed; current participation availability is uncertain.",
       "published": true,
       "related_event_ids": []
     },
