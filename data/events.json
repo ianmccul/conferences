@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1028,9 +1028,9 @@
       "summary": "Winter school on computational approaches to quantum many-body physics, with lectures on tensor networks, neural quantum states and multireference quantum chemistry methods, including theoretical foundations and research applications.",
       "official_url": "https://symposia.kias.re.kr/cqmts2027",
       "deadlines": [],
-      "notes": "Free participation. The organizer invites participants to share their experiences of using AI in research; prospective presenters can indicate interest in the registration form: https://symposia.kias.re.kr/cqmts2027/register. The announcement is primarily in Korean; lecture language is not specified.",
-      "last_checked": "2026-12-15",
-      "verification_note": "KIAS conference portal and indexed official school and registration pages confirm dates, venue, topics, fee and registration form. The direct overview returned no readable text; registration cutoff, lecture language, detailed timetable and form submission availability were not verified.",
+      "notes": "Free participation. The organizer's school and registration pages report registration closed. The announcement is primarily in Korean; lecture language is not specified.",
+      "last_checked": "2026-12-26",
+      "verification_note": "Indexed official school and registration pages checked 26 December 2026: both explicitly state registration is closed (https://symposia.kias.re.kr/cqmts2027/register). Dates, venue, fee and lecture topics are unchanged. Direct pages returned no readable text; exact registration cutoff, lecture language and detailed timetable remain unverified.",
       "published": true,
       "related_event_ids": []
     },
@@ -3114,6 +3114,50 @@
       "related_event_ids": [
         "ipam-algebra-electrons-2027"
       ]
+    },
+    {
+      "id": "slmath-tensors-school-2027",
+      "title": "Tensors and Their Applications: Foundations and Recent Advances",
+      "start_date": "2027-06-01",
+      "end_date": "2027-06-11",
+      "location": {
+        "city": "New York",
+        "country": "United States",
+        "region": "North America",
+        "venue": "Columbia University"
+      },
+      "formats": [
+        "School"
+      ],
+      "topics": [
+        "Numerical methods",
+        "Quantum information"
+      ],
+      "summary": "SLMath graduate school on mathematical foundations and applications of tensors, organized by Josh Alman and Henry Yuen. Jeroen Zuiddam lists a joint lecture series with Matthias Christandl.",
+      "official_url": "https://www.slmath.org/summer-schools/1159",
+      "deadlines": [
+        {
+          "kind": "NCTS nomination application",
+          "date": "2026-11-05",
+          "time": null,
+          "timezone": null,
+          "note": "Separate Taiwan NCTS Mathematics Division nomination route for full-time students enrolled in Taiwan; not the general SLMath nomination deadline.",
+          "source_url": "https://ncts.ntu.edu.tw/news/News/1500"
+        },
+        {
+          "kind": "Institutional nomination",
+          "date": "2027-02-01",
+          "time": null,
+          "timezone": null,
+          "note": "General SLMath summer-school deadline for nomination by the Director of Graduate Studies; capacity-limited admission.",
+          "source_url": "https://slmath-production-assets.sfo3.digitaloceanspaces.com/ckeditor_assets/attachments/3285/SLMath_Flyer_-_Summer_Graduate_Schools_2027.pdf"
+        }
+      ],
+      "notes": "SLMath's summer-school scheme accepts nominations from academic sponsoring institutions and mathematics departments of US institutions; accepted students receive local and partial travel support. The Taiwan NCTS nomination call is closed. See https://ncts.ntu.edu.tw/apply/ResearchSupport/SLMathSGSNomination for the Taiwan route.",
+      "last_checked": "2026-12-26",
+      "verification_note": "Organizer flyer and MathInstitutes listing agree on 1–11 June and Columbia University (https://www.mathinstitutes.org/events?page=3). The lecturer's university homepage (https://staff.fnwi.uva.nl/j.zuiddam/) lists 31 May–11 June; organizer dates take precedence. Individual SLMath school page returned no readable text; indexed official flyer confirms general nomination deadline and organizers, but detailed curriculum and remaining places are unverified.",
+      "published": true,
+      "related_event_ids": []
     },
     {
       "id": "swissmap-open-2027",
