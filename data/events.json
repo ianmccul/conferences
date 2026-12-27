@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -2221,6 +2221,33 @@
       ]
     },
     {
+      "id": "issp-spacetime-quantum-matter-2027",
+      "title": "Space-Time Control of Quantum Matter: Light, Sound and Plasmons",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-10",
+      "location": {
+        "city": "Kashiwa",
+        "country": "Japan",
+        "region": "Asia",
+        "venue": "Lecture Hall (6F), Institute for Solid State Physics (ISSP), The University of Tokyo"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Quantum matter",
+        "Dynamics & open systems"
+      ],
+      "summary": "Theory and experiment on spatially and temporally driven quantum matter, including correlated electrons, strong-field dynamics, magnons, plasmons, moiré excitons, acoustic transport and Floquet engineering.",
+      "official_url": "https://oka.issp.u-tokyo.ac.jp/spacetime2027/",
+      "deadlines": [],
+      "notes": "Hybrid onsite and online meeting. Registration form permits selection of individual days, poster presentations and requests for limited financial support, mainly accommodation for students and early-career poster presenters. Workshop ends at noon on March 10. Invited speakers include Mark Rudner, Yuta Murakami and Naoto Tsuji. Detailed programme is forthcoming.",
+      "last_checked": "2026-12-27",
+      "verification_note": "Official workshop page and linked registration form inspected on 27 December 2026; dates, venue, hybrid format, poster and support options confirmed. No registration fee or registration, poster or support cutoff was verified. Form submission not tested.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
       "id": "jkt-sces-2027",
       "title": "The 25th Japan-Korea-Taiwan Symposium on Strongly Correlated Electron Systems (JKT25)",
       "start_date": "2027-03-11",
@@ -3713,10 +3740,19 @@
       ],
       "summary": "Long YITP programme on hydrodynamic limits, KPZ universality, integrability, anomalous transport, quantum many-body dynamics and nonequilibrium fluctuations.",
       "official_url": "https://indico.yukawa.kyoto-u.ac.jp/event/105/",
-      "deadlines": [],
-      "notes": "Includes lectures, thematic workshops and the separately listed YKIS2027 conference on 30 August–3 September.",
-      "last_checked": "2026-10-24",
-      "verification_note": "The Indico heading and event metadata state 2027, matching weekday/date pairs; a body paragraph incorrectly says 2026. No application deadline was verified.",
+      "deadlines": [
+        {
+          "kind": "Registration (visa required)",
+          "date": "2027-06-23",
+          "time": null,
+          "timezone": null,
+          "note": "Organizer requests completion before June 23 for participants requiring a visa; register earlier.",
+          "source_url": "https://indico.yukawa.kyoto-u.ac.jp/event/105/page/153-visa"
+        }
+      ],
+      "notes": "Includes lectures, thematic workshops and the separately listed YKIS2027 conference on 30 August–3 September. Registration is free; the participants page describes onsite check-in beginning August 23 at 13:00. This is not an advance application opening date.",
+      "last_checked": "2026-12-27",
+      "verification_note": "Official Indico overview now consistently gives 2027 dates in both heading and schedule, resolving the earlier year discrepancy. Participant and visa pages inspected 27 December 2026; no general advance application cutoff or registration form was verified. Visa-related registration instruction is explicitly before June 23.",
       "published": true,
       "related_event_ids": [
         "ykis-2027"
@@ -3794,12 +3830,12 @@
         "Dynamics & open systems",
         "Quantum matter"
       ],
-      "summary": "A Yukawa International Seminar on many-body nonequilibrium systems.",
+      "summary": "Yukawa International Seminar on nonequilibrium many-body statistical mechanics, including anomalous transport, eigenstate thermalization, generalized hydrodynamics, non-reciprocal phase transitions, measurement-induced transitions and KPZ universality.",
       "official_url": "https://www.yukawa.kyoto-u.ac.jp/seminar/s53511?lang=en-GB",
       "deadlines": [],
-      "notes": "Venue: Panasonic Auditorium, Yukawa Hall, YITP.",
-      "last_checked": "2026-10-24",
-      "verification_note": "Dates confirmed; no application deadline was verified from the inspected announcement.",
+      "notes": "Venue: Panasonic Auditorium, Yukawa Hall, YITP. The conference has a dedicated page within the linked long programme: https://indico.yukawa.kyoto-u.ac.jp/event/105/page/165-conference-many-facets-of-many-body-non-equilibrium-systems.",
+      "last_checked": "2026-12-27",
+      "verification_note": "Dedicated official Indico conference page checked 27 December 2026 confirms dates, venue and expanded scientific scope. No separate conference application cutoff verified; see linked programme for shared participant and visa information.",
       "published": true,
       "related_event_ids": [
         "yitp-hydrodynamics-2027"
