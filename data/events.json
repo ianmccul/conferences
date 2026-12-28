@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -4115,6 +4115,36 @@
       "related_event_ids": [
         "nordita-long-range-quantum-simulation-2027"
       ]
+    },
+    {
+      "id": "bonn-sign27-2027",
+      "title": "SIGN27 - Workshop on the Sign Problem in QCD and Beyond",
+      "start_date": "2027-09-27",
+      "end_date": "2027-10-01",
+      "location": {
+        "city": "Bonn",
+        "country": "Germany",
+        "region": "Europe",
+        "venue": "Bethe Center for Theoretical Physics, University of Bonn, Wegelerstr. 10"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Tensor networks",
+        "Numerical methods",
+        "Gauge theories",
+        "Quantum matter",
+        "Dynamics & open systems"
+      ],
+      "summary": "Workshop linking lattice field theory and condensed matter research on the complexity of sign problems and methods for finite-density quantum field theories, doped systems, topological terms and real-time dynamics, including tensor networks, neural quantum states, quantum algorithms and Lagrangian approaches.",
+      "official_url": "https://indico.hiskp.uni-bonn.de/event/2082/",
+      "deadlines": [],
+      "notes": "The organizers plan substantial time for discussion across computational approaches.",
+      "last_checked": "2026-12-28",
+      "verification_note": "Official Indico overview, venue and committee pages checked 28 December 2026; dates, location and scientific scope confirmed. Registration, contribution deadlines, fees and remote participation are not yet verified.",
+      "published": true,
+      "related_event_ids": []
     },
     {
       "id": "ehu-bridging-quantum-math-2027",
