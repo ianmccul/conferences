@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -903,6 +903,32 @@
       "notes": "Intended for PhD students and postdocs. Henrik Larsson (UC Merced) teaches three tensor-network sessions on 8 January; accommodation, meals and optional Austin-airport transfers are included for registered participants.",
       "last_checked": "2026-11-12",
       "verification_note": "Organizer's home, programme, lecturer, venue and registration pages checked 12 November 2026. Dates, Wimberley venue, scientific scope and the 20 November registration date are explicit. The registration page still says the rates and registration link will be posted in early November; current registration availability is not confirmed. Deadline times are not given.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "hkust-quantum-materials-emergent-2027",
+      "title": "Quantum Materials and Emergent Phenomena",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-08",
+      "location": {
+        "city": "Hong Kong",
+        "country": "Hong Kong",
+        "region": "Asia",
+        "venue": "IAS1038, 1/F, Lo Ka Chung Building, Lee Shau Kee Campus, HKUST"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Quantum matter"
+      ],
+      "summary": "Workshop on unconventional superconductivity, quantum geometry, electronic correlations, topology and symmetry in low-dimensional quantum materials, moiré systems and heterostructures, with theoretical and experimental perspectives.",
+      "official_url": "https://ias.hkust.edu.hk/events/quantum-materials-and-emergent-phenomena",
+      "deadlines": [],
+      "notes": "The organizer states that seating is first come, first served. The announced daily hours are 09:00–18:00.",
+      "last_checked": "2026-12-29",
+      "verification_note": "Official HKUST IAS event page and upcoming-event calendar checked 29 December 2026; dates, room, scope, speakers and seating arrangements confirmed. Registration requirements, fees and remote participation are not specified.",
       "published": true,
       "related_event_ids": []
     },
@@ -2519,6 +2545,33 @@
       "notes": "Organizer overview lists open registration and a €150 fee covering conference materials and coffee breaks. Organizing committee: Sander De Meyer, Adwait Naravane, Jutho Haegeman, Karel Van Acoleyen and Frank Verstraete.",
       "last_checked": "2026-12-16",
       "verification_note": "Indexed official Indico overview checked 16 December 2026 confirms venue, research scope, fee, registration status and date-only deadline. Direct retrieval remains inaccessible; detailed timetable, registration form and any eligibility restrictions not verified. School classification also supported by the Ghent University doctoral course listing: https://www.ugent.be/doctoralschool/en/doctoraltraining/courses/specialistcourses/overview.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "tsimf-classical-quantum-integrability-2027",
+      "title": "Integrability on the interface between classical and quantum",
+      "start_date": "2027-04-05",
+      "end_date": "2027-04-09",
+      "location": {
+        "city": "Sanya",
+        "country": "China",
+        "region": "Asia",
+        "venue": "Room A-103, Tsinghua Sanya International Mathematics Forum (TSIMF)"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Quantum matter",
+        "Dynamics & open systems"
+      ],
+      "summary": "Mathematical physics workshop on relations between classical and quantum integrable structures, quantum R-matrices in discrete classical systems, associative Yang–Baxter equations, and potential calculational applications to quantization of integrable theories.",
+      "official_url": "https://tsimf.tsinghua.edu.cn/info/1648/2008.htm",
+      "deadlines": [],
+      "notes": "Conference ID M270401. TSIMF provides a general participation application route for researchers without an invitation, subject to approval by the workshop organizers: https://tsimf.tsinghua.edu.cn/propose_apply/participants.htm.",
+      "last_checked": "2026-12-29",
+      "verification_note": "Official individual workshop page, annual calendar and general participation instructions checked 29 December 2026. Dates, room, organizers and scope confirmed. No event-specific application deadline, fee, detailed programme or availability verified.",
       "published": true,
       "related_event_ids": []
     },
