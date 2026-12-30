@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1026,9 +1026,9 @@
           "source_url": "https://indico.phys.nthu.edu.tw/event/243/"
         }
       ],
-      "notes": "For graduate students, advanced undergraduates and postdocs. No registration fee for accepted participants. Student travel support of NT$10,000 per participant excludes NTHU and NYCU students and requires attendance for the full school. Listed lecturers: Xiao-Gang Wen, Gil Young Cho, Pin-Jui Hsu, Ryohei Kobayashi, Rina Tazai and Atsushi Fujimori. Kobayashi is scheduled for two nonperturbative many-body lectures (11–12 January), and Tazai for two lectures on unconventional correlated electron phases (13–14 January). Participants are encouraged to present posters on Wednesday; organizers will select five or six Friday oral presentations. Timetable: https://indico.phys.nthu.edu.tw/event/243/timetable/?view=indico_weeks_view.",
-      "last_checked": "2026-12-01",
-      "verification_note": "Official overview and timetable checked 1 December: Chang-Tse Hsieh is no longer listed; Rina Tazai is now listed without a tentative marker and has scheduled lectures, as does Ryohei Kobayashi. Application deadline, venue and support terms unchanged. No separate poster or oral application deadline is specified.",
+      "notes": "For graduate students, advanced undergraduates and postdocs. No registration fee for accepted participants. Student travel support of NT$10,000 per participant excludes NTHU and NYCU students and requires attendance for the full school. Current invited lecturers: Piers Coleman (online), Sungkit Yip, Chang-Tse Hsieh, Gil Young Cho, Pin-Jui Hsu, Ryohei Kobayashi, Rina Tazai and Atsushi Fujimori. Participants are encouraged to present posters on Wednesday; organizers will select five or six Friday oral presentations. Timetable: https://indico.phys.nthu.edu.tw/event/243/timetable/. Registration is closed.",
+      "last_checked": "2026-12-30",
+      "verification_note": "Official overview, timetable and registration page checked 30 December 2026. The overview lists the application deadline as 25 December; the portal displays closure on 26 December and explicitly confirms registration is closed (https://indico.phys.nthu.edu.tw/event/243/registrations/62/). No exact cutoff time verified. The updated lecturer list adds Piers Coleman and Sungkit Yip, restores Chang-Tse Hsieh and no longer lists Xiao-Gang Wen. Dates, venue and support terms are unchanged.",
       "published": true,
       "related_event_ids": []
     },
@@ -1115,7 +1115,7 @@
       "topics": [
         "Dynamics & open systems"
       ],
-      "summary": "One-day NCTS interdisciplinary school on complex systems, with lectures by researchers working in statistical physics and neighbouring quantitative fields.",
+      "summary": "One-day NCTS interdisciplinary school on complex systems, bringing statistical physics, nonlinear dynamics, quantitative experiments and theoretical and computational modeling together. Topics include nonequilibrium thermodynamics, growth dynamics and catalytic networks, membrane biophysics and quantitative cell biology.",
       "official_url": "https://www.phys.ncts.ntu.edu.tw/en/act/actnews/NCTS-2027-Frontiers-of-Complex-Systems-Winter-School-42454822/home/introduction",
       "deadlines": [
         {
@@ -1127,9 +1127,9 @@
           "source_url": "https://www.phys.ncts.ntu.edu.tw/en/act/actnews/NCTS-2027-Frontiers-of-Complex-Systems-Winter-School-42454822/home/introduction"
         }
       ],
-      "notes": "Invited speakers: Patricia Bassereau (Institut Curie), John Lock (UNSW), Thiparat Chotibut (NUS), and Wei-Hsiang Lin (Academia Sinica). NCTS states that travel and accommodation support is unavailable. Detailed lecture titles have not yet been posted.",
-      "last_checked": "2026-11-06",
-      "verification_note": "NCTS official listing confirms 18 January 2027, 09:30–17:00, NTHU, invited speakers and 11 January sign-up end date. The official TPS2027 daily programme identifies Physics Room 124. Lecture titles and a precise registration cutoff time are not published.",
+      "notes": "Scheduled 09:30–18:15. Invited speakers: Patricia Bassereau (Institut Curie), John Lock (UNSW), Thiparat Chotibut (Nanyang Technological University, Singapore), and Wei-Hsiang Lin (Academia Sinica). NCTS previously stated that travel and accommodation support is unavailable.",
+      "last_checked": "2026-12-30",
+      "verification_note": "Official NCTS event page checked 30 December 2026: dates, Physics Room 124, 11 January sign-up end date and four speakers reconfirmed. Updated advertised programme ends at 18:15 rather than 17:00 and lists lecture themes; exact registration cutoff time is not stated. Travel and accommodation support terms were not reverified.",
       "published": true,
       "related_event_ids": []
     },
