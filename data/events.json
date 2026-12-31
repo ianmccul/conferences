@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -2480,6 +2480,32 @@
       "notes": "Registration is mandatory and free; the organizer provides a registration form where participants can indicate interest in presenting a poster. Invited speakers include Angela Capel, Chi-Fang Chen, Wojciech de Roeck, Kaden Hazzard, Tomotaka Kuwahara, Andrew Lucas and Bruno Nachtergaele.",
       "last_checked": "2026-12-04",
       "verification_note": "Organizer Marius Lemm's workshop page checked 4 December 2026; dates, university, speaker list, registration terms and poster procedure confirmed. No separate registration or poster deadline is listed; form access and capacity not verified. IAMP listing also confirms dates.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
+      "id": "qprc-kias-ncts-quantum-materials-2027",
+      "title": "2027 QPRC-KIAS-NCTS Workshop on Theoretical Approaches to Quantum Materials",
+      "start_date": "2027-03-25",
+      "end_date": "2027-03-27",
+      "location": {
+        "city": "Busan",
+        "country": "South Korea",
+        "region": "Asia",
+        "venue": "Main administration building, Pusan National University"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Quantum matter"
+      ],
+      "summary": "Joint QPRC–KIAS–NCTS workshop on theoretical approaches to quantum materials, listed by KIAS under computational science.",
+      "official_url": "https://symposia.kias.re.kr/portal/",
+      "deadlines": [],
+      "notes": "Detailed programme, speakers and participation arrangements are not yet verified.",
+      "last_checked": "2026-12-31",
+      "verification_note": "Title, dates and venue confirmed from the indexed official KIAS Conference Portal listing on 31 December 2026. The live portal requires JavaScript for the event list and a dedicated workshop page could not be located. Detailed scientific topics, registration, fees and deadlines remain unverified.",
       "published": true,
       "related_event_ids": []
     },
