@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1781,21 +1781,29 @@
           "date": "2027-01-12",
           "time": null,
           "timezone": null,
-          "note": "",
+          "note": "Waitlist; may close earlier if capacity is reached.",
           "source_url": "https://indico.yukawa.kyoto-u.ac.jp/event/91/"
         },
         {
           "kind": "Registration",
+          "date": "2027-01-31",
+          "time": null,
+          "timezone": null,
+          "note": "Attendance only, according to participant guidance; linked registration form still displays 12 January. May close earlier at capacity.",
+          "source_url": "https://indico.yukawa.kyoto-u.ac.jp/event/91/"
+        },
+        {
+          "kind": "Social gathering registration",
           "date": "2027-01-12",
           "time": null,
           "timezone": null,
-          "note": "",
+          "note": "May close earlier at capacity.",
           "source_url": "https://indico.yukawa.kyoto-u.ac.jp/event/91/"
         }
       ],
-      "notes": "Registration is free. Venue: Maskawa Hall, YITP.",
-      "last_checked": "2026-11-09",
-      "verification_note": "Organizer overview and participant guidance checked 9 November 2026: short-talk application deadline is 26 November (previously listed as 20 November); no closing hour is specified. Visa-support, poster and general-registration deadlines remain as previously recorded.",
+      "notes": "Registration is free. Venue: Maskawa Hall, YITP. Attendance-only and social gathering registration are listed as open; posters are waitlisted. No accommodation or travel support for general participants.",
+      "last_checked": "2027-01-01",
+      "verification_note": "Organizer overview, participant guidance and linked Indico registration form checked 1 January 2027. Participant guidance lists attendance-only registration until 31 January, but the linked form (https://indico.yukawa.kyoto-u.ac.jp/event/91/registrations/56/) still displays 12 January; submit by the earlier date if possible. Poster and social gathering cutoffs are 12 January. All dates are date-only; form submission was not tested.",
       "published": true,
       "related_event_ids": []
     },
@@ -1900,9 +1908,9 @@
           "source_url": "https://www.thaihep.phys.sc.chula.ac.th/BKK2027QIMB/"
         }
       ],
-      "notes": "No registration fee; participants fund their own travel and accommodation. The organizers provide coffee breaks and a banquet. Optional informal research residence before and after the workshop is distinct from the workshop itself.",
-      "last_checked": "2026-12-11",
-      "verification_note": "Official workshop overview, registration form and schedule checked 11 December 2026. Dates, venue, scope, fee policy and registration deadline confirmed; no cutoff hour specified. Form is visible but submission was not tested, and the detailed schedule remains unannounced.",
+      "notes": "No registration fee; participants fund their own travel and accommodation. The organizers provide coffee breaks and a banquet. Optional informal research residence before and after the workshop is distinct from the workshop itself. Registration is now explicitly closed.",
+      "last_checked": "2027-01-01",
+      "verification_note": "Official workshop overview and schedule checked 1 January 2027: dates, venue, scope, fee policy and explicit registration closure confirmed. The previously verified 30 December 2026 registration deadline is retained; the current page no longer displays the cutoff. The exact closure time and late participation are unverified; detailed schedule remains unannounced.",
       "published": true,
       "related_event_ids": []
     },
@@ -2622,10 +2630,19 @@
       ],
       "summary": "Random tensor methods across mathematics, physics and computing, with lectures on random quantum circuits, tensor-network approaches to quantum dynamics and equilibrium, and random-tensor norms.",
       "official_url": "https://tensors-2027.sciencesconf.org/",
-      "deadlines": [],
-      "notes": "Mini-lectures include theory of tensor networks for quantum dynamics and equilibrium.",
-      "last_checked": "2026-10-29",
-      "verification_note": "Dates, venue and mini-lecture topics confirmed on the organizer site; registration and abstract deadlines were not listed.",
+      "deadlines": [
+        {
+          "kind": "Registration",
+          "date": "2026-12-01",
+          "time": null,
+          "timezone": null,
+          "note": "Organizer states that the deadline has passed.",
+          "source_url": "https://tensors-2027.sciencesconf.org/"
+        }
+      ],
+      "notes": "Mini-lectures include theory of tensor networks for quantum dynamics and equilibrium. The organizer states that the registration deadline has passed; late participation is unverified.",
+      "last_checked": "2027-01-01",
+      "verification_note": "Official event page checked 1 January 2027: dates, venue, mini-lecture topics and expired 1 December registration deadline confirmed. The year of the deadline is understood to be 2026 from the April 2027 meeting dates and the statement that the cutoff has passed. No cutoff time or separate abstract deadline was verified.",
       "published": true,
       "related_event_ids": []
     },
