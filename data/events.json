@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-30",
+  "updated": "2027-01-02",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -1781,21 +1781,29 @@
           "date": "2027-01-12",
           "time": null,
           "timezone": null,
-          "note": "",
+          "note": "Waitlist; may close earlier if capacity is reached.",
           "source_url": "https://indico.yukawa.kyoto-u.ac.jp/event/91/"
         },
         {
           "kind": "Registration",
+          "date": "2027-01-31",
+          "time": null,
+          "timezone": null,
+          "note": "Attendance only, according to participant guidance; linked registration form still displays 12 January. May close earlier at capacity.",
+          "source_url": "https://indico.yukawa.kyoto-u.ac.jp/event/91/"
+        },
+        {
+          "kind": "Social gathering registration",
           "date": "2027-01-12",
           "time": null,
           "timezone": null,
-          "note": "",
+          "note": "May close earlier at capacity.",
           "source_url": "https://indico.yukawa.kyoto-u.ac.jp/event/91/"
         }
       ],
-      "notes": "Registration is free. Venue: Maskawa Hall, YITP.",
-      "last_checked": "2026-11-09",
-      "verification_note": "Organizer overview and participant guidance checked 9 November 2026: short-talk application deadline is 26 November (previously listed as 20 November); no closing hour is specified. Visa-support, poster and general-registration deadlines remain as previously recorded.",
+      "notes": "Registration is free. Venue: Maskawa Hall, YITP. Attendance-only and social gathering registration are listed as open; posters are waitlisted. No accommodation or travel support for general participants.",
+      "last_checked": "2027-01-01",
+      "verification_note": "Organizer overview, participant guidance and linked Indico registration form checked 1 January 2027. Participant guidance lists attendance-only registration until 31 January, but the linked form (https://indico.yukawa.kyoto-u.ac.jp/event/91/registrations/56/) still displays 12 January; submit by the earlier date if possible. Poster and social gathering cutoffs are 12 January. All dates are date-only; form submission was not tested.",
       "published": true,
       "related_event_ids": []
     },
@@ -1900,9 +1908,9 @@
           "source_url": "https://www.thaihep.phys.sc.chula.ac.th/BKK2027QIMB/"
         }
       ],
-      "notes": "No registration fee; participants fund their own travel and accommodation. The organizers provide coffee breaks and a banquet. Optional informal research residence before and after the workshop is distinct from the workshop itself.",
-      "last_checked": "2026-12-11",
-      "verification_note": "Official workshop overview, registration form and schedule checked 11 December 2026. Dates, venue, scope, fee policy and registration deadline confirmed; no cutoff hour specified. Form is visible but submission was not tested, and the detailed schedule remains unannounced.",
+      "notes": "No registration fee; participants fund their own travel and accommodation. The organizers provide coffee breaks and a banquet. Optional informal research residence before and after the workshop is distinct from the workshop itself. Registration is now explicitly closed.",
+      "last_checked": "2027-01-01",
+      "verification_note": "Official workshop overview and schedule checked 1 January 2027: dates, venue, scope, fee policy and explicit registration closure confirmed. The previously verified 30 December 2026 registration deadline is retained; the current page no longer displays the cutoff. The exact closure time and late participation are unverified; detailed schedule remains unannounced.",
       "published": true,
       "related_event_ids": []
     },
@@ -2484,6 +2492,32 @@
       "related_event_ids": []
     },
     {
+      "id": "qprc-kias-ncts-quantum-materials-2027",
+      "title": "2027 QPRC-KIAS-NCTS Workshop on Theoretical Approaches to Quantum Materials",
+      "start_date": "2027-03-25",
+      "end_date": "2027-03-27",
+      "location": {
+        "city": "Busan",
+        "country": "South Korea",
+        "region": "Asia",
+        "venue": "Main administration building, Pusan National University"
+      },
+      "formats": [
+        "Workshop"
+      ],
+      "topics": [
+        "Quantum matter"
+      ],
+      "summary": "Joint QPRC–KIAS–NCTS workshop on theoretical approaches to quantum materials, listed by KIAS under computational science.",
+      "official_url": "https://symposia.kias.re.kr/portal/",
+      "deadlines": [],
+      "notes": "Detailed programme, speakers and participation arrangements are not yet verified.",
+      "last_checked": "2026-12-31",
+      "verification_note": "Title, dates and venue confirmed from the indexed official KIAS Conference Portal listing on 31 December 2026. The live portal requires JavaScript for the event list and a dedicated workshop page could not be located. Detailed scientific topics, registration, fees and deadlines remain unverified.",
+      "published": true,
+      "related_event_ids": []
+    },
+    {
       "id": "riken-qisqcd-2027",
       "title": "Quantum Information Science × Quantum Chromodynamics (QISxQCD)",
       "start_date": "2027-03-29",
@@ -2505,9 +2539,9 @@
       "summary": "Tensor networks, quantum computing and Hamiltonian methods for real-time and finite-density QCD, with an emphasis on shared computational benchmarks.",
       "official_url": "https://indico2.riken.jp/event/5803/",
       "deadlines": [],
-      "notes": "Satellite meeting of Quark Matter 2027.",
-      "last_checked": "2026-10-23",
-      "verification_note": "No participation deadline is listed on the inspected event page.",
+      "notes": "Satellite meeting of Quark Matter 2027. Presentations are invitation only; the organizer states that registration will open soon. Invited speakers include Daniel González-Cuadra, Enrique Rico and Marco Rigobello. Campus visitor pre-registration is required and will be arranged by the organizers for registered participants.",
+      "last_checked": "2027-01-02",
+      "verification_note": "Official RIKEN overview and venue page checked 2 January 2027. Dates, Nishina Hall venue, invited-only presentations, invited speaker list and forthcoming registration confirmed. No registration opening date, cutoff, fee or remote participation arrangements are specified.",
       "published": true,
       "related_event_ids": []
     },
@@ -2596,10 +2630,19 @@
       ],
       "summary": "Random tensor methods across mathematics, physics and computing, with lectures on random quantum circuits, tensor-network approaches to quantum dynamics and equilibrium, and random-tensor norms.",
       "official_url": "https://tensors-2027.sciencesconf.org/",
-      "deadlines": [],
-      "notes": "Mini-lectures include theory of tensor networks for quantum dynamics and equilibrium.",
-      "last_checked": "2026-10-29",
-      "verification_note": "Dates, venue and mini-lecture topics confirmed on the organizer site; registration and abstract deadlines were not listed.",
+      "deadlines": [
+        {
+          "kind": "Registration",
+          "date": "2026-12-01",
+          "time": null,
+          "timezone": null,
+          "note": "Organizer states that the deadline has passed.",
+          "source_url": "https://tensors-2027.sciencesconf.org/"
+        }
+      ],
+      "notes": "Mini-lectures include theory of tensor networks for quantum dynamics and equilibrium. The organizer states that the registration deadline has passed; late participation is unverified.",
+      "last_checked": "2027-01-01",
+      "verification_note": "Official event page checked 1 January 2027: dates, venue, mini-lecture topics and expired 1 December registration deadline confirmed. The year of the deadline is understood to be 2026 from the April 2027 meeting dates and the statement that the cutoff has passed. No cutoff time or separate abstract deadline was verified.",
       "published": true,
       "related_event_ids": []
     },
@@ -3259,10 +3302,19 @@
       ],
       "summary": "Mixed-state and measurement-induced phases of open quantum systems, viewed through complexity, learning and quantum error correction.",
       "official_url": "https://swissmaprs.ch/events/phases-of-open-quantum-systems-complexity-learnability-and-error-correction/",
-      "deadlines": [],
-      "notes": "Venue: SwissMAP Research Station, Les Diablerets.",
-      "last_checked": "2026-10-23",
-      "verification_note": "Dates and scope confirmed; the linked registration page returned 403, so deadlines remain unverified.",
+      "deadlines": [
+        {
+          "kind": "In-person registration",
+          "date": "2026-11-19",
+          "time": null,
+          "timezone": null,
+          "note": "The indexed organizer form lists closure on this date and explicitly states that registration is closed.",
+          "source_url": "https://indico.global/event/16590/registrations/3963/"
+        }
+      ],
+      "notes": "Venue: SwissMAP Research Station, Hotel Les Sources, Les Diablerets. In-person registration is listed as closed and requires organizer approval. Late or remote participation is unverified.",
+      "last_checked": "2027-01-02",
+      "verification_note": "Institutional event page and indexed official Indico overview and registration form checked 2 January 2027. The form lists opening on 2 November 2026 and closure on 19 November 2026. Direct retrieval of the form remains unavailable; no cutoff time, reopening or alternative participation route was verified.",
       "published": true,
       "related_event_ids": []
     },

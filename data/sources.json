@@ -210,6 +210,11 @@
       "name": "Simons Center for Geometry and Physics workshop calendar",
       "url": "https://scgp.stonybrook.edu/science/workshops",
       "region": "North America"
+    },
+    {
+      "name": "KIAS Conference Portal (upcoming academic events)",
+      "url": "https://symposia.kias.re.kr/portal/",
+      "region": "Korea"
     }
   ]
 }
