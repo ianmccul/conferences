@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "events": [
     {
       "id": "ini-tn-school-2026",
@@ -2539,9 +2539,9 @@
       "summary": "Tensor networks, quantum computing and Hamiltonian methods for real-time and finite-density QCD, with an emphasis on shared computational benchmarks.",
       "official_url": "https://indico2.riken.jp/event/5803/",
       "deadlines": [],
-      "notes": "Satellite meeting of Quark Matter 2027.",
-      "last_checked": "2026-10-23",
-      "verification_note": "No participation deadline is listed on the inspected event page.",
+      "notes": "Satellite meeting of Quark Matter 2027. Presentations are invitation only; the organizer states that registration will open soon. Invited speakers include Daniel González-Cuadra, Enrique Rico and Marco Rigobello. Campus visitor pre-registration is required and will be arranged by the organizers for registered participants.",
+      "last_checked": "2027-01-02",
+      "verification_note": "Official RIKEN overview and venue page checked 2 January 2027. Dates, Nishina Hall venue, invited-only presentations, invited speaker list and forthcoming registration confirmed. No registration opening date, cutoff, fee or remote participation arrangements are specified.",
       "published": true,
       "related_event_ids": []
     },
@@ -3302,10 +3302,19 @@
       ],
       "summary": "Mixed-state and measurement-induced phases of open quantum systems, viewed through complexity, learning and quantum error correction.",
       "official_url": "https://swissmaprs.ch/events/phases-of-open-quantum-systems-complexity-learnability-and-error-correction/",
-      "deadlines": [],
-      "notes": "Venue: SwissMAP Research Station, Les Diablerets.",
-      "last_checked": "2026-10-23",
-      "verification_note": "Dates and scope confirmed; the linked registration page returned 403, so deadlines remain unverified.",
+      "deadlines": [
+        {
+          "kind": "In-person registration",
+          "date": "2026-11-19",
+          "time": null,
+          "timezone": null,
+          "note": "The indexed organizer form lists closure on this date and explicitly states that registration is closed.",
+          "source_url": "https://indico.global/event/16590/registrations/3963/"
+        }
+      ],
+      "notes": "Venue: SwissMAP Research Station, Hotel Les Sources, Les Diablerets. In-person registration is listed as closed and requires organizer approval. Late or remote participation is unverified.",
+      "last_checked": "2027-01-02",
+      "verification_note": "Institutional event page and indexed official Indico overview and registration form checked 2 January 2027. The form lists opening on 2 November 2026 and closure on 19 November 2026. Direct retrieval of the form remains unavailable; no cutoff time, reopening or alternative participation route was verified.",
       "published": true,
       "related_event_ids": []
     },
